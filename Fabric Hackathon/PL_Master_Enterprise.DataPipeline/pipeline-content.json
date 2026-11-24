@@ -92,7 +92,7 @@
                                               "name":  "ACT_Invoke_ERP_Incremental",
                                               "dependsOn":  [
                                                                 {
-                                                                    "activity":  "ACT_Invoke_FHIR_Pipeline",
+                                                                    "activity":  "ACT_Invoke_Lab_CSV",
                                                                     "dependencyConditions":  [
                                                                                                  "Succeeded"
                                                                                              ]
