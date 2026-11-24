@@ -1,0 +1,25 @@
+﻿CREATE TABLE [Silver].[Coverage] (
+    [coverage_sk]          VARCHAR (64)   NULL,
+    [coverage_id]          VARCHAR (8000) NULL,
+    [patient_id]           VARCHAR (8000) NULL,
+    [beneficiary_display]  VARCHAR (8000) NULL,
+    [subscriber_id]        VARCHAR (8000) NULL,
+    [subscriber_display]   VARCHAR (8000) NULL,
+    [subscriber_member_id] VARCHAR (8000) NULL,
+    [payor_org_id]         VARCHAR (8000) NULL,
+    [payor_display]        VARCHAR (8000) NULL,
+    [coverage_status]      VARCHAR (8000) NULL,
+    [coverage_order]       BIGINT         NULL,
+    [network]              VARCHAR (8000) NULL,
+    [type_display]         VARCHAR (8000) NULL,
+    [class_name]           VARCHAR (8000) NULL,
+    [relationship_display] VARCHAR (8000) NULL,
+    [period_start]         VARCHAR (8000) NULL,
+    [period_end]           VARCHAR (8000) NULL,
+    [effective_start_date] DATETIME2 (0)  NULL,
+    [effective_end_date]   DATETIME2 (0)  NULL,
+    [is_current]           INT            NOT NULL,
+    [meta_lastupdated]     DATETIME2 (0)  NULL,
+    [Silver_loaded_at]     DATETIME2 (0)  NULL
+);
+GO

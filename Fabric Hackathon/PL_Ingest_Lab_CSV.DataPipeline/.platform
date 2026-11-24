@@ -1,0 +1,11 @@
+﻿{
+    "config":  {
+                   "version":  "2.0",
+                   "logicalId":  "b0bb09f3-ab9f-4012-b6f7-a9cea39ff981"
+               },
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+    "metadata":  {
+                     "displayName":  "PL_Ingest_Lab_CSV",
+                     "type":  "DataPipeline"
+                 }
+}

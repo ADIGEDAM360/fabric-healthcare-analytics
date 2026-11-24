@@ -1,0 +1,8 @@
+{
+  "PatientId": "PT-101",
+  "Timestamp": "2026-10-21T10:00:00Z",
+  "HeartRate": 78,
+  "SpO2": 98.5,
+  "SystolicBP": 120,
+  "DiastolicBP": 80
+}

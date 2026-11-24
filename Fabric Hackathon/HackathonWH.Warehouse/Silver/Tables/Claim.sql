@@ -1,0 +1,26 @@
+﻿CREATE TABLE [Silver].[Claim] (
+    [claim_sk]             VARCHAR (64)   NULL,
+    [claim_id]             VARCHAR (8000) NULL,
+    [patient_id]           VARCHAR (8000) NULL,
+    [provider_id]          VARCHAR (8000) NULL,
+    [provider_display]     VARCHAR (8000) NULL,
+    [insurer_org_id]       VARCHAR (8000) NULL,
+    [insurer_display]      VARCHAR (8000) NULL,
+    [facility_id]          VARCHAR (8000) NULL,
+    [coverage_id]          VARCHAR (8000) NULL,
+    [claim_status]         VARCHAR (8000) NULL,
+    [claim_use]            VARCHAR (8000) NULL,
+    [type_code]            VARCHAR (8000) NULL,
+    [type_display]         VARCHAR (8000) NULL,
+    [priority_code]        VARCHAR (8000) NULL,
+    [claim_created_date]   DATETIME2 (0)  NULL,
+    [billable_period_start] DATETIME2 (0) NULL,
+    [billable_period_end]  DATETIME2 (0)  NULL,
+    [total_amount]         FLOAT (53)     NULL,
+    [total_currency]       VARCHAR (8000) NULL,
+    [is_latest]            INT            NOT NULL,
+    [version_rank]         BIGINT         NULL,
+    [meta_lastupdated]     DATETIME2 (0)  NULL,
+    [Silver_loaded_at]     DATETIME2 (0)  NULL
+);
+GO

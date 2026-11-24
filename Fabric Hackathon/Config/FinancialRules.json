@@ -1,0 +1,68 @@
+{
+  "ERP_Invoices": {
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "InvoiceId",
+      "PatientId",
+      "GrossAmount",
+      "NetAmount",
+      "InvoiceStatus"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "FIN_ID_001",
+        "category": "Completeness",
+        "field": "InvoiceId",
+        "type": "not_null",
+        "reason": "Mandatory InvoiceId is NULL — record cannot be traced or settled"
+      },
+      {
+        "rule_id": "FIN_ID_002",
+        "category": "Referential Integrity",
+        "field": "PatientId",
+        "type": "not_null",
+        "reason": "Mandatory PatientId is NULL — cannot link invoice to a patient"
+      },
+      {
+        "rule_id": "FIN_001",
+        "category": "Domain & Range",
+        "field": "GrossAmount",
+        "type": "range",
+        "min": 0.0,
+        "max": 10000000.0,
+        "reason": "GrossAmount is negative or exceeds legal limits"
+      },
+      {
+        "rule_id": "FIN_002",
+        "category": "Financial Integrity",
+        "field": "NetAmount",
+        "type": "sql_expr",
+        "expression": "NetAmount <= GrossAmount",
+        "reason": "Discount Inversion: NetAmount exceeds GrossAmount"
+      },
+      {
+        "rule_id": "FIN_003",
+        "category": "Domain & Range",
+        "field": "NetAmount",
+        "type": "range",
+        "min": 0.0,
+        "max": 10000000.0,
+        "reason": "NetAmount cannot be negative"
+      },
+      {
+        "rule_id": "FIN_STAT_004",
+        "category": "Standardization",
+        "field": "InvoiceStatus",
+        "type": "in_set",
+        "values": [
+          "ISSUED",
+          "PAID",
+          "CANCELLED",
+          "DISPUTED",
+          "PENDING"
+        ],
+        "reason": "InvoiceStatus is not in approved financial lifecycle"
+      }
+    ]
+  }
+}

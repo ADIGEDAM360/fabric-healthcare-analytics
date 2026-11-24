@@ -1,0 +1,527 @@
+﻿{
+    "properties":  {
+                       "activities":  [
+                                          {
+                                              "type":  "Lookup",
+                                              "typeProperties":  {
+                                                                     "source":  {
+                                                                                    "type":  "FabricSqlDatabaseSource",
+                                                                                    "sqlReaderQuery":  "SELECT\n    ac.*,                     \n    ap.AbsoluteUrl,\n    ap.MaxRequestNumber\nFROM Config.ApiConfig ac\nLEFT JOIN (\n    SELECT\n        ApiConfigId,\n        MAX(CASE WHEN PaginationType = \u0027AbsoluteUrl\u0027\n                 THEN PaginationValue END) AS AbsoluteUrl,\n        MAX(CASE WHEN PaginationType = \u0027MaxRequestNumber\u0027\n                 THEN PaginationValue END) AS MaxRequestNumber\n    FROM Config.ApiPagination\n    WHERE PaginationType IN (\u0027AbsoluteUrl\u0027, \u0027MaxRequestNumber\u0027)\n    GROUP BY ApiConfigId\n) ap\n    ON ac.ApiConfigId = ap.ApiConfigId;",
+                                                                                    "partitionOption":  "None",
+                                                                                    "queryTimeout":  "02:00:00"
+                                                                                },
+                                                                     "datasetSettings":  {
+                                                                                             "type":  "FabricSqlDatabaseTable",
+                                                                                             "schema":  [
+
+                                                                                                        ],
+                                                                                             "connectionSettings":  {
+                                                                                                                        "name":  "SqlHackathon",
+                                                                                                                        "properties":  {
+                                                                                                                                           "type":  "FabricSqlDatabase",
+                                                                                                                                           "typeProperties":  {
+                                                                                                                                                                  "artifactId":  "6dd897d0-cacc-a7b9-495a-bc810047bc62",
+                                                                                                                                                                  "workspaceId":  "00000000-0000-0000-0000-000000000000"
+                                                                                                                                                              },
+                                                                                                                                           "externalReferences":  {
+                                                                                                                                                                      "connection":  "bb02827c-eac2-417e-b83f-62a75c5259b3"
+                                                                                                                                                                  },
+                                                                                                                                           "annotations":  [
+
+                                                                                                                                                           ]
+                                                                                                                                       }
+                                                                                                                    },
+                                                                                             "annotations":  [
+
+                                                                                                             ]
+                                                                                         },
+                                                                     "firstRowOnly":  false
+                                                                 },
+                                              "policy":  {
+                                                             "timeout":  "0.12:00:00",
+                                                             "retry":  0,
+                                                             "retryIntervalInSeconds":  30,
+                                                             "secureInput":  false,
+                                                             "secureOutput":  false
+                                                         },
+                                              "name":  "ACT_Lookup_GetApiConfig",
+                                              "dependsOn":  [
+                                                                {
+                                                                    "activity":  "ACT_StoredProcedure_BeginProcessing",
+                                                                    "dependencyConditions":  [
+                                                                                                 "Succeeded"
+                                                                                             ]
+                                                                }
+                                                            ]
+                                          },
+                                          {
+                                              "type":  "ForEach",
+                                              "typeProperties":  {
+                                                                     "batchCount":  4,
+                                                                     "items":  {
+                                                                                   "value":  "@activity(\u0027ACT_Lookup_GetApiConfig\u0027).output.value",
+                                                                                   "type":  "Expression"
+                                                                               },
+                                                                     "activities":  [
+                                                                                        {
+                                                                                            "type":  "Copy",
+                                                                                            "typeProperties":  {
+                                                                                                                   "source":  {
+                                                                                                                                  "type":  "RestSource",
+                                                                                                                                  "requestMethod":  {
+                                                                                                                                                        "value":  "@item().HttpMethod",
+                                                                                                                                                        "type":  "Expression"
+                                                                                                                                                    },
+                                                                                                                                  "paginationRules":  {
+                                                                                                                                                          "AbsoluteUrl":  {
+                                                                                                                                                                              "value":  "@item().AbsoluteUrl",
+                                                                                                                                                                              "type":  "Expression"
+                                                                                                                                                                          },
+                                                                                                                                                          "MaxRequestNumber":  {
+                                                                                                                                                                                   "value":  "@item().MaxRequestNumber",
+                                                                                                                                                                                   "type":  "Expression"
+                                                                                                                                                                               }
+                                                                                                                                                      },
+                                                                                                                                  "httpRequestTimeout":  "00:01:40",
+                                                                                                                                  "requestInterval":  "00.00:00:00.010",
+                                                                                                                                  "datasetSettings":  {
+                                                                                                                                                          "type":  "RestResource",
+                                                                                                                                                          "typeProperties":  {
+                                                                                                                                                                                 "relativeUrl":  {
+                                                                                                                                                                                                     "value":  "@item().RelativeUrl",
+                                                                                                                                                                                                     "type":  "Expression"
+                                                                                                                                                                                                 }
+                                                                                                                                                                             },
+                                                                                                                                                          "schema":  [
+
+                                                                                                                                                                     ],
+                                                                                                                                                          "externalReferences":  {
+                                                                                                                                                                                     "connection":  "@item().SourceConnectionId"
+                                                                                                                                                                                 },
+                                                                                                                                                          "annotations":  [
+
+                                                                                                                                                                          ]
+                                                                                                                                                      }
+                                                                                                                              },
+                                                                                                                   "sink":  {
+                                                                                                                                "type":  "JsonSink",
+                                                                                                                                "formatSettings":  {
+                                                                                                                                                       "type":  "JsonWriteSettings"
+                                                                                                                                                   },
+                                                                                                                                "storeSettings":  {
+                                                                                                                                                      "type":  "LakehouseWriteSettings"
+                                                                                                                                                  },
+                                                                                                                                "datasetSettings":  {
+                                                                                                                                                        "type":  "Json",
+                                                                                                                                                        "typeProperties":  {
+                                                                                                                                                                               "location":  {
+                                                                                                                                                                                                "type":  "LakehouseLocation",
+                                                                                                                                                                                                "folderPath":  {
+                                                                                                                                                                                                                   "value":  "@item().DestinationPath",
+                                                                                                                                                                                                                   "type":  "Expression"
+                                                                                                                                                                                                               },
+                                                                                                                                                                                                "fileName":  {
+                                                                                                                                                                                                                 "value":  "@concat(pipeline().RunId, \u0027_\u0027, item().RelativeUrl, \u0027.\u0027, item().FileFormat)",
+                                                                                                                                                                                                                 "type":  "Expression"
+                                                                                                                                                                                                             }
+                                                                                                                                                                                            }
+                                                                                                                                                                           },
+                                                                                                                                                        "schema":  {
+
+                                                                                                                                                                   },
+                                                                                                                                                        "linkedService":  {
+                                                                                                                                                                              "name":  "HackathonLh",
+                                                                                                                                                                              "properties":  {
+                                                                                                                                                                                                 "type":  "Lakehouse",
+                                                                                                                                                                                                 "typeProperties":  {
+                                                                                                                                                                                                                        "artifactId":  "2539d5aa-c349-8d61-4771-f39b7df0e8d0",
+                                                                                                                                                                                                                        "workspaceId":  "00000000-0000-0000-0000-000000000000",
+                                                                                                                                                                                                                        "rootFolder":  "Files"
+                                                                                                                                                                                                                    },
+                                                                                                                                                                                                 "annotations":  [
+
+                                                                                                                                                                                                                 ]
+                                                                                                                                                                                             }
+                                                                                                                                                                          },
+                                                                                                                                                        "annotations":  [
+
+                                                                                                                                                                        ]
+                                                                                                                                                    }
+                                                                                                                            },
+                                                                                                                   "enableStaging":  false
+                                                                                                               },
+                                                                                            "policy":  {
+                                                                                                           "timeout":  "0.12:00:00",
+                                                                                                           "retry":  0,
+                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "secureInput":  false,
+                                                                                                           "secureOutput":  false
+                                                                                                       },
+                                                                                            "name":  "ACT_Copydata_APIToLh",
+                                                                                            "dependsOn":  [
+
+                                                                                                          ]
+                                                                                        },
+                                                                                        {
+                                                                                            "type":  "SqlServerStoredProcedure",
+                                                                                            "typeProperties":  {
+                                                                                                                   "storedProcedureName":  "[Log].[sp_LogActivityExecution]",
+                                                                                                                   "storedProcedureParameters":  {
+                                                                                                                                                     "PipelineRunId":  {
+                                                                                                                                                                           "value":  {
+                                                                                                                                                                                         "value":  "@pipeline().RunId",
+                                                                                                                                                                                         "type":  "Expression"
+                                                                                                                                                                                     },
+                                                                                                                                                                           "type":  "String"
+                                                                                                                                                                       },
+                                                                                                                                                     "PipelineNm":  {
+                                                                                                                                                                        "value":  {
+                                                                                                                                                                                      "value":  "@pipeline().Pipeline",
+                                                                                                                                                                                      "type":  "Expression"
+                                                                                                                                                                                  },
+                                                                                                                                                                        "type":  "String"
+                                                                                                                                                                    },
+                                                                                                                                                     "ActivityName":  {
+                                                                                                                                                                          "value":  "\u0027ACT_Copydata_APIToLh\u0027",
+                                                                                                                                                                          "type":  "String"
+                                                                                                                                                                      },
+                                                                                                                                                     "ActivityType":  {
+                                                                                                                                                                          "value":  "\u0027Copy\u0027",
+                                                                                                                                                                          "type":  "String"
+                                                                                                                                                                      },
+                                                                                                                                                     "ExecutionStatus":  {
+                                                                                                                                                                             "value":  "\u0027SUCCEEDED\u0027",
+                                                                                                                                                                             "type":  "String"
+                                                                                                                                                                         },
+                                                                                                                                                     "RowsRead":  {
+                                                                                                                                                                      "value":  {
+                                                                                                                                                                                    "value":  "@activity(\u0027ACT_Copydata_APIToLh\u0027).output.rowsRead",
+                                                                                                                                                                                    "type":  "Expression"
+                                                                                                                                                                                },
+                                                                                                                                                                      "type":  "Int64"
+                                                                                                                                                                  },
+                                                                                                                                                     "RowsWritten":  {
+                                                                                                                                                                         "value":  {
+                                                                                                                                                                                       "value":  "@activity(\u0027ACT_Copydata_APIToLh\u0027).output.rowsCopied",
+                                                                                                                                                                                       "type":  "Expression"
+                                                                                                                                                                                   },
+                                                                                                                                                                         "type":  "Int64"
+                                                                                                                                                                     },
+                                                                                                                                                     "DataReadBytes":  {
+                                                                                                                                                                           "value":  {
+                                                                                                                                                                                         "value":  "@activity(\u0027ACT_Copydata_APIToLh\u0027).output.dataRead",
+                                                                                                                                                                                         "type":  "Expression"
+                                                                                                                                                                                     },
+                                                                                                                                                                           "type":  "Int64"
+                                                                                                                                                                       },
+                                                                                                                                                     "ThroughputKBps":  {
+                                                                                                                                                                            "value":  {
+                                                                                                                                                                                          "value":  "@activity(\u0027ACT_Copydata_APIToLh\u0027).output.throughput",
+                                                                                                                                                                                          "type":  "Expression"
+                                                                                                                                                                                      },
+                                                                                                                                                                            "type":  "Double"
+                                                                                                                                                                        },
+                                                                                                                                                     "DurationSeconds":  {
+                                                                                                                                                                             "value":  {
+                                                                                                                                                                                           "value":  "@activity(\u0027ACT_Copydata_APIToLh\u0027).output.copyDuration",
+                                                                                                                                                                                           "type":  "Expression"
+                                                                                                                                                                                       },
+                                                                                                                                                                             "type":  "Int32"
+                                                                                                                                                                         }
+                                                                                                                                                 }
+                                                                                                               },
+                                                                                            "connectionSettings":  {
+                                                                                                                       "name":  "SqlHackathon",
+                                                                                                                       "properties":  {
+                                                                                                                                          "type":  "FabricSqlDatabase",
+                                                                                                                                          "typeProperties":  {
+                                                                                                                                                                 "artifactId":  "6dd897d0-cacc-a7b9-495a-bc810047bc62",
+                                                                                                                                                                 "workspaceId":  "00000000-0000-0000-0000-000000000000"
+                                                                                                                                                             },
+                                                                                                                                          "externalReferences":  {
+                                                                                                                                                                     "connection":  "bb02827c-eac2-417e-b83f-62a75c5259b3"
+                                                                                                                                                                 },
+                                                                                                                                          "annotations":  [
+
+                                                                                                                                                          ]
+                                                                                                                                      }
+                                                                                                                   },
+                                                                                            "policy":  {
+                                                                                                           "timeout":  "0.12:00:00",
+                                                                                                           "retry":  0,
+                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "secureInput":  false,
+                                                                                                           "secureOutput":  false
+                                                                                                       },
+                                                                                            "name":  "ACT_StoredProcedure_EntityLog",
+                                                                                            "dependsOn":  [
+                                                                                                              {
+                                                                                                                  "activity":  "ACT_Copydata_APIToLh",
+                                                                                                                  "dependencyConditions":  [
+                                                                                                                                               "Succeeded"
+                                                                                                                                           ]
+                                                                                                              }
+                                                                                                          ]
+                                                                                        },
+                                                                                        {
+                                                                                            "type":  "TridentNotebook",
+                                                                                            "typeProperties":  {
+                                                                                                                   "notebookId":  "675efe6b-1c7f-9ef6-4353-d72752ee18d8",
+                                                                                                                   "workspaceId":  "00000000-0000-0000-0000-000000000000",
+                                                                                                                   "parameters":  {
+                                                                                                                                      "WORKSPACE_ID":  {
+                                                                                                                                                           "value":  {
+                                                                                                                                                                         "value":  "@item().DestinationWorkspaceId",
+                                                                                                                                                                         "type":  "Expression"
+                                                                                                                                                                     },
+                                                                                                                                                           "type":  "string"
+                                                                                                                                                       },
+                                                                                                                                      "LAKEHOUSE_ID":  {
+                                                                                                                                                           "value":  {
+                                                                                                                                                                         "value":  "@item().DestinationLakehouseId",
+                                                                                                                                                                         "type":  "Expression"
+                                                                                                                                                                     },
+                                                                                                                                                           "type":  "string"
+                                                                                                                                                       },
+                                                                                                                                      "JSON_FILE_PATH":  {
+                                                                                                                                                             "value":  {
+                                                                                                                                                                           "value":  "@concat(item().DestinationPath,pipeline().RunId, \u0027_\u0027, item().RelativeUrl, \u0027.\u0027, item().FileFormat)",
+                                                                                                                                                                           "type":  "Expression"
+                                                                                                                                                                       },
+                                                                                                                                                             "type":  "string"
+                                                                                                                                                         },
+                                                                                                                                      "TARGET_TABLE":  {
+                                                                                                                                                           "value":  {
+                                                                                                                                                                         "value":  "@item().RelativeUrl",
+                                                                                                                                                                         "type":  "Expression"
+                                                                                                                                                                     },
+                                                                                                                                                           "type":  "string"
+                                                                                                                                                       }
+                                                                                                                                  }
+                                                                                                               },
+                                                                                            "policy":  {
+                                                                                                           "timeout":  "0.12:00:00",
+                                                                                                           "retry":  0,
+                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "secureInput":  false,
+                                                                                                           "secureOutput":  false
+                                                                                                       },
+                                                                                            "name":  "ACT_Notebook_DataProcessing",
+                                                                                            "dependsOn":  [
+                                                                                                              {
+                                                                                                                  "activity":  "ACT_StoredProcedure_EntityLog",
+                                                                                                                  "dependencyConditions":  [
+                                                                                                                                               "Succeeded"
+                                                                                                                                           ]
+                                                                                                              }
+                                                                                                          ]
+                                                                                        },
+                                                                                        {
+                                                                                            "type":  "SqlServerStoredProcedure",
+                                                                                            "typeProperties":  {
+                                                                                                                   "storedProcedureName":  "[Log].[sp_LogActivityExecution]",
+                                                                                                                   "storedProcedureParameters":  {
+                                                                                                                                                     "PipelineRunId":  {
+                                                                                                                                                                           "value":  {
+                                                                                                                                                                                         "value":  "@pipeline().RunId",
+                                                                                                                                                                                         "type":  "Expression"
+                                                                                                                                                                                     },
+                                                                                                                                                                           "type":  "String"
+                                                                                                                                                                       },
+                                                                                                                                                     "PipelineNm":  {
+                                                                                                                                                                        "value":  {
+                                                                                                                                                                                      "value":  "@pipeline().Pipeline",
+                                                                                                                                                                                      "type":  "Expression"
+                                                                                                                                                                                  },
+                                                                                                                                                                        "type":  "String"
+                                                                                                                                                                    },
+                                                                                                                                                     "ActivityName":  {
+                                                                                                                                                                          "value":  "\u0027ACT_Notebook_DataProcessing\u0027",
+                                                                                                                                                                          "type":  "String"
+                                                                                                                                                                      },
+                                                                                                                                                     "ActivityType":  {
+                                                                                                                                                                          "value":  "\u0027Notebook\u0027",
+                                                                                                                                                                          "type":  "String"
+                                                                                                                                                                      },
+                                                                                                                                                     "ExecutionStatus":  {
+                                                                                                                                                                             "value":  "\u0027SUCCEEDED\u0027",
+                                                                                                                                                                             "type":  "String"
+                                                                                                                                                                         },
+                                                                                                                                                     "DurationSeconds":  {
+                                                                                                                                                                             "value":  {
+                                                                                                                                                                                           "value":  "@activity(\u0027ACT_Notebook_DataProcessing\u0027).output.executionDuration",
+                                                                                                                                                                                           "type":  "Expression"
+                                                                                                                                                                                       },
+                                                                                                                                                                             "type":  "Int32"
+                                                                                                                                                                         }
+                                                                                                                                                 }
+                                                                                                               },
+                                                                                            "connectionSettings":  {
+                                                                                                                       "name":  "SqlHackathon",
+                                                                                                                       "properties":  {
+                                                                                                                                          "type":  "FabricSqlDatabase",
+                                                                                                                                          "typeProperties":  {
+                                                                                                                                                                 "artifactId":  "6dd897d0-cacc-a7b9-495a-bc810047bc62",
+                                                                                                                                                                 "workspaceId":  "00000000-0000-0000-0000-000000000000"
+                                                                                                                                                             },
+                                                                                                                                          "externalReferences":  {
+                                                                                                                                                                     "connection":  "bb02827c-eac2-417e-b83f-62a75c5259b3"
+                                                                                                                                                                 },
+                                                                                                                                          "annotations":  [
+
+                                                                                                                                                          ]
+                                                                                                                                      }
+                                                                                                                   },
+                                                                                            "policy":  {
+                                                                                                           "timeout":  "0.12:00:00",
+                                                                                                           "retry":  0,
+                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "secureInput":  false,
+                                                                                                           "secureOutput":  false
+                                                                                                       },
+                                                                                            "name":  "ACT_StoredProcedure_EntityLog_NB",
+                                                                                            "dependsOn":  [
+                                                                                                              {
+                                                                                                                  "activity":  "ACT_Notebook_DataProcessing",
+                                                                                                                  "dependencyConditions":  [
+                                                                                                                                               "Succeeded"
+                                                                                                                                           ]
+                                                                                                              }
+                                                                                                          ]
+                                                                                        }
+                                                                                    ]
+                                                                 },
+                                              "name":  "ACT_ForEachProcessApiEndpoint",
+                                              "dependsOn":  [
+                                                                {
+                                                                    "activity":  "ACT_Lookup_GetApiConfig",
+                                                                    "dependencyConditions":  [
+                                                                                                 "Succeeded"
+                                                                                             ]
+                                                                }
+                                                            ]
+                                          },
+                                          {
+                                              "type":  "SqlServerStoredProcedure",
+                                              "typeProperties":  {
+                                                                     "storedProcedureName":  "[Log].[sp_Pipeline_Start]",
+                                                                     "storedProcedureParameters":  {
+                                                                                                       "PipelineName":  {
+                                                                                                                            "value":  {
+                                                                                                                                          "value":  "@pipeline().Pipeline",
+                                                                                                                                          "type":  "Expression"
+                                                                                                                                      },
+                                                                                                                            "type":  "String"
+                                                                                                                        },
+                                                                                                       "PipelineRunId":  {
+                                                                                                                             "value":  {
+                                                                                                                                           "value":  "@pipeline().RunId",
+                                                                                                                                           "type":  "Expression"
+                                                                                                                                       },
+                                                                                                                             "type":  "String"
+                                                                                                                         },
+                                                                                                       "ParentPipelineRunId":  {
+                                                                                                                                   "value":  {
+                                                                                                                                                 "value":  "@pipeline().Pipeline",
+                                                                                                                                                 "type":  "Expression"
+                                                                                                                                             },
+                                                                                                                                   "type":  "String"
+                                                                                                                               },
+                                                                                                       "TriggerType":  {
+                                                                                                                           "value":  {
+                                                                                                                                         "value":  "@pipeline().TriggerType",
+                                                                                                                                         "type":  "Expression"
+                                                                                                                                     },
+                                                                                                                           "type":  "String"
+                                                                                                                       },
+                                                                                                       "WorkspaceId":  {
+                                                                                                                           "value":  {
+                                                                                                                                         "value":  "@pipeline().DataFactory",
+                                                                                                                                         "type":  "Expression"
+                                                                                                                                     },
+                                                                                                                           "type":  "String"
+                                                                                                                       }
+                                                                                                   }
+                                                                 },
+                                              "connectionSettings":  {
+                                                                         "name":  "SqlHackathon",
+                                                                         "properties":  {
+                                                                                            "type":  "FabricSqlDatabase",
+                                                                                            "typeProperties":  {
+                                                                                                                   "artifactId":  "6dd897d0-cacc-a7b9-495a-bc810047bc62",
+                                                                                                                   "workspaceId":  "00000000-0000-0000-0000-000000000000"
+                                                                                                               },
+                                                                                            "externalReferences":  {
+                                                                                                                       "connection":  "bb02827c-eac2-417e-b83f-62a75c5259b3"
+                                                                                                                   },
+                                                                                            "annotations":  [
+
+                                                                                                            ]
+                                                                                        }
+                                                                     },
+                                              "policy":  {
+                                                             "timeout":  "0.12:00:00",
+                                                             "retry":  0,
+                                                             "retryIntervalInSeconds":  30,
+                                                             "secureInput":  false,
+                                                             "secureOutput":  false
+                                                         },
+                                              "name":  "ACT_StoredProcedure_BeginProcessing",
+                                              "dependsOn":  [
+
+                                                            ]
+                                          },
+                                          {
+                                              "type":  "SqlServerStoredProcedure",
+                                              "typeProperties":  {
+                                                                     "storedProcedureName":  "[Log].[sp_Pipeline_End]",
+                                                                     "storedProcedureParameters":  {
+                                                                                                       "Status":  {
+                                                                                                                      "value":  "\u0027SUCCEEDED\u0027",
+                                                                                                                      "type":  "String"
+                                                                                                                  },
+                                                                                                       "PipelineRunId":  {
+                                                                                                                             "value":  {
+                                                                                                                                           "value":  "@pipeline().RunId",
+                                                                                                                                           "type":  "Expression"
+                                                                                                                                       },
+                                                                                                                             "type":  "String"
+                                                                                                                         }
+                                                                                                   }
+                                                                 },
+                                              "connectionSettings":  {
+                                                                         "name":  "SqlHackathon",
+                                                                         "properties":  {
+                                                                                            "type":  "FabricSqlDatabase",
+                                                                                            "typeProperties":  {
+                                                                                                                   "artifactId":  "6dd897d0-cacc-a7b9-495a-bc810047bc62",
+                                                                                                                   "workspaceId":  "00000000-0000-0000-0000-000000000000"
+                                                                                                               },
+                                                                                            "externalReferences":  {
+                                                                                                                       "connection":  "bb02827c-eac2-417e-b83f-62a75c5259b3"
+                                                                                                                   },
+                                                                                            "annotations":  [
+
+                                                                                                            ]
+                                                                                        }
+                                                                     },
+                                              "policy":  {
+                                                             "timeout":  "0.12:00:00",
+                                                             "retry":  0,
+                                                             "retryIntervalInSeconds":  30,
+                                                             "secureInput":  false,
+                                                             "secureOutput":  false
+                                                         },
+                                              "name":  "ACT_StoredProcedure_EndProcessing",
+                                              "dependsOn":  [
+                                                                {
+                                                                    "activity":  "ACT_ForEachProcessApiEndpoint",
+                                                                    "dependencyConditions":  [
+                                                                                                 "Succeeded"
+                                                                                             ]
+                                                                }
+                                                            ]
+                                          }
+                                      ]
+                   }
+}

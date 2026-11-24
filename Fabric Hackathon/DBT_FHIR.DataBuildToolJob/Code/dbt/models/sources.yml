@@ -1,0 +1,28 @@
+version: 2
+
+sources:
+  - name: Silver
+    description: >
+      Silver Layer dimensional views and facts created in HackathonWH.
+    schema: Silver
+
+    tables:
+      # ── Core 5 Master Dimensions & Facts ──
+      - name: dim_patient
+      - name: dim_coverage
+      - name: dim_organization
+      - name: fact_claim
+      - name: stg_erp_invoices
+
+      # ── Financial Invoice Facts ──
+      - name: fact_invoice
+      - name: fact_invoice_line_item
+
+      # ── Granular Claim Items & Clinical Helper Views ──
+      - name: fact_claim_item
+      - name: fact_claim_diagnosis
+      - name: fact_claim_procedure
+      - name: fact_claim_care_team
+
+      # ── Calendar Analytics ──
+      - name: last_wrkday_mth

@@ -1,0 +1,64 @@
+{
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-001",
+        "name": [
+          {
+            "use": "official",
+            "family": "Smith",
+            "given": ["John", "Michael"]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1985-04-12",
+        "address": [
+          {
+            "line": ["123 Medical Center Blvd"],
+            "city": "Boston",
+            "state": "MA",
+            "postalCode": "02115"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "555-0199",
+            "use": "home"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-002",
+        "name": [
+          {
+            "use": "official",
+            "family": "Taylor",
+            "given": ["Sarah"]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-09-23",
+        "address": [
+          {
+            "line": ["456 Healthcare Way"],
+            "city": "Cambridge",
+            "state": "MA",
+            "postalCode": "02138"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "email",
+            "value": "sarah.taylor@example.com",
+            "use": "work"
+          }
+        ]
+      }
+    }
+  ]
+}

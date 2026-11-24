@@ -1,0 +1,44 @@
+{
+  "PlasmaGlucose": {
+    "min": 1,
+    "max": 500,
+    "unit": "mg/dL",
+    "type": "int",
+    "description": "Fasting blood glucose clinical human range"
+  },
+  "DiastolicBloodPressure": {
+    "min": 30,
+    "max": 250,
+    "unit": "mmHg",
+    "type": "int",
+    "description": "Diastolic blood pressure resting range"
+  },
+  "TricepsThickness": {
+    "min": 1,
+    "max": 100,
+    "unit": "mm",
+    "type": "int",
+    "description": "Triceps skin fold thickness"
+  },
+  "SerumInsulin": {
+    "min": 1,
+    "max": 900,
+    "unit": "mu U/ml",
+    "type": "int",
+    "description": "2-hour serum insulin"
+  },
+  "BMI": {
+    "min": 10.0,
+    "max": 80.0,
+    "unit": "kg/m2",
+    "type": "float",
+    "description": "Body mass index physiological range"
+  },
+  "Age": {
+    "min": 0,
+    "max": 130,
+    "unit": "years",
+    "type": "int",
+    "description": "Patient age range"
+  }
+}

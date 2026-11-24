@@ -1,0 +1,25 @@
+﻿CREATE TABLE [Gold].[FinancialSummaryByOrg] (
+    [report_month]         DATE           NULL,
+    [claim_year]           INT            NULL,
+    [claim_month]          INT            NULL,
+    [claim_use]            VARCHAR (8000) NULL,
+    [claim_type]           VARCHAR (8000) NULL,
+    [insurer_org_id]       VARCHAR (8000) NULL,
+    [insurer_name]         VARCHAR (8000) NULL,
+    [insurer_type]         VARCHAR (8000) NULL,
+    [insurer_state]        VARCHAR (8000) NULL,
+    [facility_id]          VARCHAR (8000) NULL,
+    [facility_name]        VARCHAR (8000) NULL,
+    [facility_city]        VARCHAR (8000) NULL,
+    [facility_state]       VARCHAR (8000) NULL,
+    [patient_state]        VARCHAR (8000) NULL,
+    [total_claims]         INT            NULL,
+    [unique_patients]      INT            NULL,
+    [active_claims]        INT            NULL,
+    [cancelled_claims]     INT            NULL,
+    [errored_claims]       INT            NULL,
+    [total_claimed_amount] FLOAT (53)     NULL,
+    [avg_claim_amount]     FLOAT (53)     NULL,
+    [gold_loaded_at]       DATETIME2 (0)  NULL
+);
+GO

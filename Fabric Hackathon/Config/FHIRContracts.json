@@ -1,0 +1,180 @@
+{
+  "Coverage": {
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "entry_resource_id",
+      "entry_resource_status",
+      "entry_resource_beneficiary_reference",
+      "entry_resource_beneficiary_display",
+      "entry_resource_subscriber_reference",
+      "entry_resource_subscriber_display",
+      "entry_resource_subscriberid",
+      "entry_resource_payor_reference",
+      "entry_resource_payor_display",
+      "entry_resource_type_coding_code",
+      "entry_resource_type_coding_display",
+      "entry_resource_class_value",
+      "entry_resource_class_name",
+      "entry_resource_relationship_coding_code",
+      "entry_resource_period_start",
+      "entry_resource_period_end",
+      "entry_resource_meta_lastupdated"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_COV_001",
+        "category": "Completeness",
+        "field": "entry_resource_id",
+        "type": "not_null",
+        "reason": "Missing mandatory Coverage resource ID"
+      },
+      {
+        "rule_id": "DQ_COV_002",
+        "category": "Referential Integrity",
+        "field": "entry_resource_beneficiary_reference",
+        "type": "not_null",
+        "reason": "Orphan coverage: Beneficiary patient reference cannot be NULL"
+      }
+    ]
+  },
+  "Claim": {
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "entry_resource_id",
+      "entry_resource_status",
+      "entry_resource_use",
+      "entry_resource_patient_reference",
+      "entry_resource_provider_reference",
+      "entry_resource_provider_display",
+      "entry_resource_insurer_reference",
+      "entry_resource_insurer_display",
+      "entry_resource_facility_reference",
+      "entry_resource_insurance_coverage_reference",
+      "entry_resource_total_value",
+      "entry_resource_total_currency",
+      "entry_resource_created",
+      "entry_resource_billableperiod_start",
+      "entry_resource_billableperiod_end",
+      "entry_resource_meta_lastupdated"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_CLM_001",
+        "category": "Completeness",
+        "field": "entry_resource_id",
+        "type": "not_null",
+        "reason": "Missing mandatory Claim ID"
+      },
+      {
+        "rule_id": "DQ_CLM_002",
+        "category": "Referential Integrity",
+        "field": "entry_resource_patient_reference",
+        "type": "not_null",
+        "reason": "Orphan claim: Patient reference cannot be NULL"
+      },
+      {
+        "rule_id": "DQ_CLM_003",
+        "category": "Domain & Range",
+        "field": "entry_resource_total_value",
+        "type": "range",
+        "min": 0.0,
+        "max": 5000000.0,
+        "reason": "Claim total amount exceeds legitimate bounds [0.0 to 5,000,000.0]"
+      }
+    ]
+  },
+  "Patient": {
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "entry_resource_id",
+      "entry_resource_name_family",
+      "entry_resource_name_given",
+      "entry_resource_gender",
+      "entry_resource_birthdate",
+      "entry_resource_address_use",
+      "entry_resource_address_line",
+      "entry_resource_address_city",
+      "entry_resource_address_state",
+      "entry_resource_address_postalcode",
+      "entry_resource_address_text",
+      "entry_resource_telecom_system",
+      "entry_resource_telecom_use",
+      "entry_resource_telecom_value",
+      "entry_resource_text_div",
+      "entry_resource_text_status",
+      "entry_resource_meta_lastupdated",
+      "entry_resource_meta_source",
+      "entry_resource_meta_versionid",
+      "entry_resource_resourcetype",
+      "entry_search_mode",
+      "entry_fullurl"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_PAT_001",
+        "category": "Completeness",
+        "field": "entry_resource_id",
+        "type": "not_null",
+        "reason": "Missing mandatory Patient resource ID"
+      },
+      {
+        "rule_id": "DQ_PAT_002",
+        "category": "Standardization",
+        "field": "entry_resource_gender",
+        "type": "in_set",
+        "values": [
+          "male",
+          "female",
+          "other",
+          "unknown"
+        ],
+        "reason": "Gender value does not conform to FHIR administrative taxonomy"
+      }
+    ]
+  },
+  "Organization": {
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "entry_resource_id",
+      "entry_resource_name",
+      "entry_resource_alias",
+      "entry_resource_active",
+      "entry_resource_language",
+      "entry_resource_type_coding_code",
+      "entry_resource_type_coding_display",
+      "entry_resource_type_coding_system",
+      "entry_resource_type_text",
+      "entry_resource_address_use",
+      "entry_resource_address_type",
+      "entry_resource_address_text",
+      "entry_resource_address_line",
+      "entry_resource_address_city",
+      "entry_resource_address_district",
+      "entry_resource_address_state",
+      "entry_resource_address_postalcode",
+      "entry_resource_address_country",
+      "entry_resource_telecom_system",
+      "entry_resource_telecom_use",
+      "entry_resource_telecom_value",
+      "entry_resource_telecom_rank",
+      "entry_resource_meta_lastupdated",
+      "entry_resource_meta_versionid"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_ORG_001",
+        "category": "Completeness",
+        "field": "entry_resource_id",
+        "type": "not_null",
+        "reason": "Missing mandatory Organization ID"
+      },
+      {
+        "rule_id": "DQ_ORG_002",
+        "category": "Completeness",
+        "field": "entry_resource_name",
+        "type": "not_null",
+        "reason": "Missing mandatory Organization Name"
+      }
+    ]
+  }
+}
