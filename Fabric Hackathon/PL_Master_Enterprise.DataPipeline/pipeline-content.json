@@ -92,7 +92,7 @@
                                               "name":  "ACT_Invoke_ERP_Incremental",
                                               "dependsOn":  [
                                                                 {
-                                                                    "activity":  "ACT_Invoke_Lab_CSV",
+                                                                    "activity":  "ACT_Invoke_FHIR_Pipeline",
                                                                     "dependencyConditions":  [
                                                                                                  "Succeeded"
                                                                                              ]
@@ -109,7 +109,7 @@
                                               "name":  "ACT_Invoke_Lab_CSV",
                                               "dependsOn":  [
                                                                 {
-                                                                    "activity":  "ACT_Invoke_FHIR_Pipeline",
+                                                                    "activity":  "ACT_Invoke_ERP_Incremental",
                                                                     "dependencyConditions":  [
                                                                                                  "Succeeded"
                                                                                              ]
@@ -126,12 +126,6 @@
                                                                  },
                                               "name":  "ACT_RunDBT",
                                               "dependsOn":  [
-                                                                {
-                                                                    "activity":  "ACT_Invoke_ERP_Incremental",
-                                                                    "dependencyConditions":  [
-                                                                                                 "Succeeded"
-                                                                                             ]
-                                                                },
                                                                 {
                                                                     "activity":  "ACT_Invoke_Lab_CSV",
                                                                     "dependencyConditions":  [
