@@ -328,15 +328,71 @@ else:
 # META   "language_group": "synapse_pyspark"
 # META }
 
-# CELL 8: Pillar 2 Telemetry & Pipeline Exit ********************
+# CELL 8: Pillar 2 & 5 Telemetry, Lineage Accounting & Delta Persistence ********************
 
 duration_sec = round(time.time() - start_time, 2)
-notebookutils.notebook.exit([
-    f"RowCount: {clean_count}",
-    f"QuarantinedCount: {corrupt_count}",
-    f"Duration: {duration_sec}s",
-    f"FileSize: {size_in_bytes}"
+
+print(f"""
+============================================================
+📊 PILLAR 2 & 5 TELEMETRY & LINEAGE ACCOUNTING (FHIR {TARGET_TABLE}):
+   Target Table      : {TARGET_TABLE}
+   Pipeline Run ID   : {PIPELINE_RUN_ID}
+   ─────────────────────────────────────────────────────
+   Total Rows Read   : {total_read}
+   Clean Rows Written: {clean_count}
+   Quarantined (DLQ) : {corrupt_count}
+   Data Conservation : {clean_count + corrupt_count} == {total_read} (100% Conserved)
+   Execution Duration: {duration_sec}s
+============================================================
+""")
+
+# STEP 1: Persist lineage record to Lakehouse Delta Table (Pillar 5)
+from datetime import datetime
+from pyspark.sql.types import StructType, StructField, StringType, IntegerType, TimestampType
+
+lineage_record = [{
+    "PipelineRunId": str(PIPELINE_RUN_ID),
+    "SourceEntity": f"FHIR_{TARGET_TABLE}",
+    "TargetTable": str(TARGET_TABLE),
+    "RowsRead": int(total_read),
+    "RowsWritten": int(clean_count),
+    "QuarantineRows": int(corrupt_count),
+    "AuditTimestampUtc": datetime.utcnow()
+}]
+
+lineage_schema = StructType([
+    StructField("PipelineRunId", StringType(), False),
+    StructField("SourceEntity", StringType(), False),
+    StructField("TargetTable", StringType(), False),
+    StructField("RowsRead", IntegerType(), False),
+    StructField("RowsWritten", IntegerType(), False),
+    StructField("QuarantineRows", IntegerType(), False),
+    StructField("AuditTimestampUtc", TimestampType(), False)
 ])
+
+df_lineage = spark.createDataFrame(lineage_record, schema=lineage_schema)
+(
+    df_lineage.write
+              .format("delta")
+              .mode("append")
+              .option("mergeSchema", "true")
+              .saveAsTable("HackathonLh.dbo.DataLineageAudit")
+)
+print(f"✅ [Pillar 5] Successfully persisted Lineage record for [{PIPELINE_RUN_ID}] into HackathonLh.dbo.DataLineageAudit")
+
+# STEP 2: Return structured JSON for Data Factory Orchestrator
+lineage_output = {
+    "Status": "SUCCEEDED",
+    "PipelineRunId": str(PIPELINE_RUN_ID),
+    "SourceEntity": f"FHIR_{TARGET_TABLE}",
+    "RowsRead": int(total_read),
+    "RowsWritten": int(clean_count),
+    "QuarantineRows": int(corrupt_count),
+    "IsConserved": bool((clean_count + corrupt_count) == total_read),
+    "DurationSeconds": duration_sec
+}
+
+notebookutils.notebook.exit(json.dumps(lineage_output))
 
 # METADATA ********************
 

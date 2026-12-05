@@ -140,7 +140,7 @@ class EnterpriseLabProcessor:
         duration_sec = round(time.time() - self.start_time, 2)
         print(f"""
         ============================================================
-        📊 PILLAR 2 TELEMETRY & LINEAGE ACCOUNTING:
+        📊 PILLAR 2 & 5 TELEMETRY & LINEAGE ACCOUNTING:
            Total Rows Read:          {total_rows_read}
            Clean Rows Inserted:      {len(valid_records)}
            Quarantined (DLQ) Rows:   {len(quarantine_records)}
@@ -148,6 +148,61 @@ class EnterpriseLabProcessor:
            Data Conservation:        {len(valid_records) + len(quarantine_records)} == {total_rows_read} (100% Conserved)
         ============================================================
         """)
+
+        # STEP 1: Persist lineage record to Lakehouse Delta Table (Pillar 5)
+        from pyspark.sql.types import StructType, StructField, StringType, IntegerType, TimestampType
+
+        lineage_record = [{
+            "PipelineRunId": str(self.pipeline_run_id),
+            "SourceEntity": "Lab_Diagnostics",
+            "TargetTable": str(self.clean_table),
+            "RowsRead": int(total_rows_read),
+            "RowsWritten": int(len(valid_records)),
+            "QuarantineRows": int(len(quarantine_records)),
+            "AuditTimestampUtc": datetime.utcnow()
+        }]
+
+        lineage_schema = StructType([
+            StructField("PipelineRunId", StringType(), False),
+            StructField("SourceEntity", StringType(), False),
+            StructField("TargetTable", StringType(), False),
+            StructField("RowsRead", IntegerType(), False),
+            StructField("RowsWritten", IntegerType(), False),
+            StructField("QuarantineRows", IntegerType(), False),
+            StructField("AuditTimestampUtc", TimestampType(), False)
+        ])
+
+        df_lineage = self.spark.createDataFrame(lineage_record, schema=lineage_schema)
+        (
+            df_lineage.write
+                      .format("delta")
+                      .mode("append")
+                      .option("mergeSchema", "true")
+                      .saveAsTable("HackathonLh.dbo.DataLineageAudit")
+        )
+        print(f"✅ [Pillar 5] Successfully persisted Lineage record for [{self.pipeline_run_id}] into HackathonLh.dbo.DataLineageAudit")
+
+        # STEP 2: Return structured JSON for Data Factory Orchestrator
+        lineage_output = {
+            "Status": "SUCCEEDED",
+            "PipelineRunId": str(self.pipeline_run_id),
+            "SourceEntity": "Lab_Diagnostics",
+            "RowsRead": int(total_rows_read),
+            "RowsWritten": int(len(valid_records)),
+            "QuarantineRows": int(len(quarantine_records)),
+            "IsConserved": bool((len(valid_records) + len(quarantine_records)) == total_rows_read),
+            "DurationSeconds": duration_sec
+        }
+
+        try:
+            from notebookutils import mssparkutils
+            mssparkutils.notebook.exit(json.dumps(lineage_output))
+        except Exception:
+            try:
+                import notebookutils
+                notebookutils.notebook.exit(json.dumps(lineage_output))
+            except Exception:
+                pass
 
 # 4. EXECUTE ENGINE
 processor = EnterpriseLabProcessor(

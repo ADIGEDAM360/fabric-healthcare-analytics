@@ -119,6 +119,100 @@
                                           },
                                           {
                                               "typeProperties":  {
+                                                                     "source":  {
+                                                                                    "type":  "FabricSqlDatabaseSource",
+                                                                                    "sqlReaderStoredProcedureName":  "[Log].[sp_EvaluateDataQualityCircuitBreaker]",
+                                                                                    "storedProcedureParameters":  {
+                                                                                                                      "PipelineRunId":  {
+                                                                                                                                            "value":  {
+                                                                                                                                                          "value":  "@pipeline().RunId",
+                                                                                                                                                          "type":  "Expression"
+                                                                                                                                                      },
+                                                                                                                                            "type":  "String"
+                                                                                                                                        },
+                                                                                                                      "MaxAllowedDlqRatio":  {
+                                                                                                                                                 "value":  "0.05",
+                                                                                                                                                 "type":  "Decimal"
+                                                                                                                                             },
+                                                                                                                      "MinBatchSize":  {
+                                                                                                                                           "value":  "20",
+                                                                                                                                           "type":  "Int32"
+                                                                                                                                       }
+                                                                                                                  },
+                                                                                    "partitionOption":  "None",
+                                                                                    "queryTimeout":  "02:00:00"
+                                                                                },
+                                                                     "datasetSettings":  {
+                                                                                             "type":  "FabricSqlDatabaseTable",
+                                                                                             "schema":  [
+
+                                                                                                        ],
+                                                                                             "connectionSettings":  {
+                                                                                                                        "name":  "SqlHackathon",
+                                                                                                                        "properties":  {
+                                                                                                                                           "type":  "FabricSqlDatabase",
+                                                                                                                                           "typeProperties":  {
+                                                                                                                                                                  "artifactId":  "6dd897d0-cacc-a7b9-495a-bc810047bc62",
+                                                                                                                                                                  "workspaceId":  "00000000-0000-0000-0000-000000000000"
+                                                                                                                                                              },
+                                                                                                                                           "externalReferences":  {
+                                                                                                                                                                      "connection":  "bb02827c-eac2-417e-b83f-62a75c5259b3"
+                                                                                                                                                                  }
+                                                                                                                                       }
+                                                                                                                    }
+                                                                                         },
+                                                                     "firstRowOnly":  true
+                                                                 },
+                                              "name":  "ACT_Check_CircuitBreaker",
+                                              "dependsOn":  [
+                                                                {
+                                                                    "activity":  "ACT_Invoke_Lab_CSV",
+                                                                    "dependencyConditions":  [
+                                                                                                 "Succeeded"
+                                                                                             ]
+                                                                }
+                                                            ],
+                                              "type":  "Lookup"
+                                          },
+                                          {
+                                              "typeProperties":  {
+                                                                     "expression":  {
+                                                                                        "value":  "@equals(activity(\u0027ACT_Check_CircuitBreaker\u0027).output.firstRow.CircuitStatus, \u0027PASSED\u0027)",
+                                                                                        "type":  "Expression"
+                                                                                    },
+                                                                     "ifTrueActivities":  [
+
+                                                                                          ],
+                                                                     "ifFalseActivities":  [
+                                                                                               {
+                                                                                                   "name":  "ACT_Fail_CircuitBreaker",
+                                                                                                   "type":  "Fail",
+                                                                                                   "dependsOn":  [
+
+                                                                                                                 ],
+                                                                                                   "typeProperties":  {
+                                                                                                                          "message":  {
+                                                                                                                                          "value":  "@activity(\u0027ACT_Check_CircuitBreaker\u0027).output.firstRow.BreachReason",
+                                                                                                                                          "type":  "Expression"
+                                                                                                                                      },
+                                                                                                                          "errorCode":  "CIRCUIT_BREAKER_TRIPPED"
+                                                                                                                      }
+                                                                                               }
+                                                                                           ]
+                                                                 },
+                                              "name":  "ACT_Gate_CircuitBreaker",
+                                              "dependsOn":  [
+                                                                {
+                                                                    "activity":  "ACT_Check_CircuitBreaker",
+                                                                    "dependencyConditions":  [
+                                                                                                 "Succeeded"
+                                                                                             ]
+                                                                }
+                                                            ],
+                                              "type":  "IfCondition"
+                                          },
+                                          {
+                                              "typeProperties":  {
                                                                      "dataBuildToolJobId":  "5dd1923c-ed5d-bd57-468f-4681ffb2c842",
                                                                      "workspaceId":  "00000000-0000-0000-0000-000000000000",
                                                                      "fullRefresh":  true,
@@ -127,7 +221,7 @@
                                               "name":  "ACT_RunDBT",
                                               "dependsOn":  [
                                                                 {
-                                                                    "activity":  "ACT_Invoke_Lab_CSV",
+                                                                    "activity":  "ACT_Gate_CircuitBreaker",
                                                                     "dependencyConditions":  [
                                                                                                  "Succeeded"
                                                                                              ]
@@ -191,7 +285,7 @@
                                               "typeProperties":  {
                                                                      "variableName":  "MasterError",
                                                                      "value":  {
-                                                                                   "value":  "@concat(activity(\u0027ACT_Invoke_FHIR_Pipeline\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_Invoke_ERP_Incremental\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_Invoke_Lab_CSV\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_RunDBT\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_Invoke_AIGenMetadata\u0027)?.error?.message)",
+                                                                                   "value":  "@concat(activity(\u0027ACT_Invoke_FHIR_Pipeline\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_Invoke_ERP_Incremental\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_Invoke_Lab_CSV\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_Gate_CircuitBreaker\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_RunDBT\u0027)?.error?.message,\u0027|^\u0027,activity(\u0027ACT_Invoke_AIGenMetadata\u0027)?.error?.message)",
                                                                                    "type":  "Expression"
                                                                                }
                                                                  },
@@ -213,6 +307,13 @@
                                                                 },
                                                                 {
                                                                     "activity":  "ACT_Invoke_Lab_CSV",
+                                                                    "dependencyConditions":  [
+                                                                                                 "Completed",
+                                                                                                 "Skipped"
+                                                                                             ]
+                                                                },
+                                                                {
+                                                                    "activity":  "ACT_Gate_CircuitBreaker",
                                                                     "dependencyConditions":  [
                                                                                                  "Completed",
                                                                                                  "Skipped"
