@@ -32,6 +32,8 @@ WITH base AS (
         entry_resource_telecom_value                           AS telecom_value,
         CAST(entry_resource_telecom_value AS VARCHAR(100))     AS telecom_phone,
         entry_resource_telecom_rank                            AS telecom_rank,
+        CAST(NULL AS VARCHAR(100))                             AS parent_org_id,
+        CAST(NULL AS VARCHAR(200))                             AS parent_org_display,
         CAST(entry_resource_meta_lastupdated AS DATE)          AS effective_start_date,
         CAST(
             LEAD(entry_resource_meta_lastupdated) OVER (
@@ -83,6 +85,8 @@ SELECT
     telecom_value,
     telecom_phone,
     telecom_rank,
+    parent_org_id,
+    parent_org_display,
     effective_start_date,
     DATEADD(DAY, -1, effective_end_date_raw)                   AS effective_end_date,
     CASE WHEN effective_end_date_raw IS NULL THEN 1 ELSE 0 END AS is_current,

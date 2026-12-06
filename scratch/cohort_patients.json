@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1013280",
+    "name": "Arjun Johnson",
+    "ward": "ICU-Bed-01"
+  },
+  {
+    "id": "1013284",
+    "name": "Emily Brown",
+    "ward": "ICU-Bed-02"
+  },
+  {
+    "id": "1013288",
+    "name": "John Anderson",
+    "ward": "ICU-Bed-03"
+  },
+  {
+    "id": "1013292",
+    "name": "Ava Sharma",
+    "ward": "ICU-Bed-04"
+  },
+  {
+    "id": "1013296",
+    "name": "Vikram Johnson",
+    "ward": "ICU-Bed-05"
+  },
+  {
+    "id": "1013300",
+    "name": "Ava Brown",
+    "ward": "ICU-Bed-06"
+  },
+  {
+    "id": "1013304",
+    "name": "Arjun Taylor",
+    "ward": "ICU-Bed-01"
+  },
+  {
+    "id": "1013308",
+    "name": "Priya Taylor",
+    "ward": "ICU-Bed-02"
+  }
+]

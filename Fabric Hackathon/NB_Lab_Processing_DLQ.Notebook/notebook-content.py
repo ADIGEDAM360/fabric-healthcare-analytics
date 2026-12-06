@@ -38,8 +38,8 @@ import json
 import uuid
 import time
 from datetime import datetime
-from typing import Optional, Dict, Any, List
-from pydantic import BaseModel, ConfigDict, model_validator
+from typing import Optional, Dict, Any, List, Union
+from pydantic import BaseModel, ConfigDict, model_validator, field_validator
 from pyspark.sql import SparkSession, DataFrame
 from pyspark.sql.functions import current_timestamp, lit
 
@@ -67,7 +67,19 @@ print(f"✅ Loaded {len(CLINICAL_CATALOG)} clinical reference rules: {list(CLINI
 # 2. DYNAMIC CONTRACT MODEL (Zero Hardcoded Fields)
 class DynamicLabDiagnosticRecord(BaseModel):
     model_config = ConfigDict(extra="allow")
-    PatientID: int
+    PatientID: Union[int, str]
+
+    @field_validator("PatientID")
+    @classmethod
+    def validate_patient_id(cls, v: Any) -> Union[int, str]:
+        if isinstance(v, bool) or v is None:
+            raise ValueError("Missing mandatory PatientID")
+        if isinstance(v, int):
+            return v
+        s = str(v).strip()
+        if not s or s.lower() in ("none", "nan", "null"):
+            raise ValueError("Missing mandatory PatientID")
+        return int(s) if s.isdigit() else s
 
     @model_validator(mode="before")
     @classmethod

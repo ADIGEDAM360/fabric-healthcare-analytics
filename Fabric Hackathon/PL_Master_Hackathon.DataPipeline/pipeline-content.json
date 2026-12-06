@@ -1,4 +1,4 @@
-﻿{
+{
     "properties":  {
                        "activities":  [
                                           {
@@ -6,7 +6,7 @@
                                               "typeProperties":  {
                                                                      "source":  {
                                                                                     "type":  "FabricSqlDatabaseSource",
-                                                                                    "sqlReaderQuery":  "SELECT\n    ac.*,                     \n    ap.AbsoluteUrl,\n    ap.MaxRequestNumber\nFROM Config.ApiConfig ac\nLEFT JOIN (\n    SELECT\n        ApiConfigId,\n        MAX(CASE WHEN PaginationType = \u0027AbsoluteUrl\u0027\n                 THEN PaginationValue END) AS AbsoluteUrl,\n        MAX(CASE WHEN PaginationType = \u0027MaxRequestNumber\u0027\n                 THEN PaginationValue END) AS MaxRequestNumber\n    FROM Config.ApiPagination\n    WHERE PaginationType IN (\u0027AbsoluteUrl\u0027, \u0027MaxRequestNumber\u0027)\n    GROUP BY ApiConfigId\n) ap\n    ON ac.ApiConfigId = ap.ApiConfigId;",
+                                                                                    "sqlReaderQuery":  "SELECT\n    ac.*,\n    ap.AbsoluteUrl,\n    ap.MaxRequestNumber,\n    qp.QueryString\nFROM Config.ApiConfig ac\nLEFT JOIN (\n    SELECT\n        ApiConfigId,\n        MAX(CASE WHEN PaginationType = \u0027AbsoluteUrl\u0027\n                 THEN PaginationValue END) AS AbsoluteUrl,\n        MAX(CASE WHEN PaginationType = \u0027MaxRequestNumber\u0027\n                 THEN PaginationValue END) AS MaxRequestNumber\n    FROM Config.ApiPagination\n    WHERE PaginationType IN (\u0027AbsoluteUrl\u0027, \u0027MaxRequestNumber\u0027)\n    GROUP BY ApiConfigId\n) ap\n    ON ac.ApiConfigId = ap.ApiConfigId\nLEFT JOIN (\n    SELECT\n        ApiConfigId,\n        STRING_AGG(CONCAT(ParamName, \u0027=\u0027, ParamValue), \u0027\u0026\u0027)\n            WITHIN GROUP (ORDER BY SortOrder) AS QueryString\n    FROM Config.ApiQueryParams\n    WHERE IsActive = 1\n    GROUP BY ApiConfigId\n) qp\n    ON ac.ApiConfigId = qp.ApiConfigId;",
                                                                                     "partitionOption":  "None",
                                                                                     "queryTimeout":  "02:00:00"
                                                                                 },
@@ -57,7 +57,7 @@
                                           {
                                               "type":  "ForEach",
                                               "typeProperties":  {
-                                                                     "batchCount":  4,
+                                                                     "isSequential":  true,
                                                                      "items":  {
                                                                                    "value":  "@activity(\u0027ACT_Lookup_GetApiConfig\u0027).output.value",
                                                                                    "type":  "Expression"
@@ -88,7 +88,7 @@
                                                                                                                                                           "type":  "RestResource",
                                                                                                                                                           "typeProperties":  {
                                                                                                                                                                                  "relativeUrl":  {
-                                                                                                                                                                                                     "value":  "@item().RelativeUrl",
+                                                                                                                                                                                                     "value":  "@if(empty(item()?.QueryString), item().RelativeUrl, concat(item().RelativeUrl, if(contains(item().RelativeUrl, \u0027?\u0027), \u0027\u0026\u0027, \u0027?\u0027), item().QueryString))",
                                                                                                                                                                                                      "type":  "Expression"
                                                                                                                                                                                                  }
                                                                                                                                                                              },
@@ -152,8 +152,8 @@
                                                                                                                },
                                                                                             "policy":  {
                                                                                                            "timeout":  "0.12:00:00",
-                                                                                                           "retry":  0,
-                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "retry":  2,
+                                                                                                           "retryIntervalInSeconds":  60,
                                                                                                            "secureInput":  false,
                                                                                                            "secureOutput":  false
                                                                                                        },
@@ -248,8 +248,8 @@
                                                                                                                    },
                                                                                             "policy":  {
                                                                                                            "timeout":  "0.12:00:00",
-                                                                                                           "retry":  0,
-                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "retry":  2,
+                                                                                                           "retryIntervalInSeconds":  60,
                                                                                                            "secureInput":  false,
                                                                                                            "secureOutput":  false
                                                                                                        },
@@ -296,13 +296,20 @@
                                                                                                                                                                          "type":  "Expression"
                                                                                                                                                                      },
                                                                                                                                                            "type":  "string"
-                                                                                                                                                       }
+                                                                                                                                                       },
+                                                                                                                                      "PIPELINE_RUN_ID":  {
+                                                                                                                                                              "value":  {
+                                                                                                                                                                            "value":  "@pipeline().RunId",
+                                                                                                                                                                            "type":  "Expression"
+                                                                                                                                                                        },
+                                                                                                                                                              "type":  "string"
+                                                                                                                                                          }
                                                                                                                                   }
                                                                                                                },
                                                                                             "policy":  {
                                                                                                            "timeout":  "0.12:00:00",
-                                                                                                           "retry":  0,
-                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "retry":  2,
+                                                                                                           "retryIntervalInSeconds":  60,
                                                                                                            "secureInput":  false,
                                                                                                            "secureOutput":  false
                                                                                                        },
@@ -374,8 +381,8 @@
                                                                                                                    },
                                                                                             "policy":  {
                                                                                                            "timeout":  "0.12:00:00",
-                                                                                                           "retry":  0,
-                                                                                                           "retryIntervalInSeconds":  30,
+                                                                                                           "retry":  2,
+                                                                                                           "retryIntervalInSeconds":  60,
                                                                                                            "secureInput":  false,
                                                                                                            "secureOutput":  false
                                                                                                        },

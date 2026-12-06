@@ -215,7 +215,10 @@
                                                                                                                                                            "type":  "string"
                                                                                                                                                        },
                                                                                                                                       "pipeline_run_id":  {
-                                                                                                                                                              "value":  "MANUAL_RUN",
+                                                                                                                                                              "value":  {
+                                                                                                                                                                            "value":  "@pipeline().RunId",
+                                                                                                                                                                            "type":  "Expression"
+                                                                                                                                                                        },
                                                                                                                                                               "type":  "string"
                                                                                                                                                           },
                                                                                                                                       "dlq_table":  {
