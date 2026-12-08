@@ -1,70 +1,146 @@
+import argparse
+import json
+import os
+import random
 import sys
 import time
-import json
-import random
-from datetime import datetime
-from azure.eventhub import EventHubProducerClient, EventData
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List
+
+try:
+    from azure.eventhub import EventData, EventHubProducerClient
+except ImportError:
+    EventHubProducerClient = None
+    EventData = None
 
 # ==============================================================================
-# REAL-TIME ICU PATIENT TELEMETRY SIMULATOR FOR FABRIC EVENTSTREAM
+# REAL-TIME ICU PATIENT TELEMETRY SIMULATOR FOR FABRIC EVENTSTREAM (SOURCE 4)
+# ==============================================================================
+# Reads live FHIR cohort patients from scratch/cohort_patients.json (1013280..)
+# Reads Event Hub connection string securely from environment variables:
+#   EVENTHUB_CONNECTION_STR  (Fabric Eventstream Custom Endpoint SAS string)
+#   EVENTHUB_NAME            (Optional if EntityPath= is inside CONNECTION_STR)
 # ==============================================================================
 
-CONNECTION_STR = "Endpoint=sb://esehsgc3j3dk5egmf73k2c.servicebus.windows.net/;SharedAccessKeyName=key_ad90428f-2597-4284-88ad-9bfffe2db92e;SharedAccessKey=yUC5AE+ZUWN1OYnkCgQrJ78h4Ix8YVf9J+AEhPD19/0="
-EVENTHUB_NAME = "esehsgc3j3dk5egmf73k2c_eh"
+DEFAULT_COHORT_FILE = Path(__file__).resolve().parent / "cohort_patients.json"
 
-patients = [
-    {"id": "PT-101", "name": "John Doe", "ward": "ICU-Bed-01"},
-    {"id": "PT-102", "name": "Sarah Smith", "ward": "ICU-Bed-02"},
-    {"id": "PT-103", "name": "Michael Brown", "ward": "ICU-Bed-03"},
-    {"id": "PT-104", "name": "Emily Davis", "ward": "ICU-Bed-04"}
-]
 
-def generate_patient_telemetry():
+def load_cohort_patients(cohort_path: Path = DEFAULT_COHORT_FILE) -> List[Dict[str, str]]:
+    """Load live FHIR cohort patients so ICU telemetry joins cleanly to Gold.Patient360."""
+    if not cohort_path.exists():
+        raise FileNotFoundError(
+            f"Cohort file not found at {cohort_path}. Run Block 1 cohort alignment first."
+        )
+    with open(cohort_path, "r", encoding="utf-8") as f:
+        patients = json.load(f)
+    if not patients:
+        raise ValueError(f"Cohort file {cohort_path} is empty.")
+    return patients
+
+
+def generate_patient_telemetry(
+    patients: List[Dict[str, str]], inject_glitches: bool = False
+) -> Dict[str, Any]:
+    """Generate one ICU bedside telemetry payload with normal, critical, or glitch states."""
     patient = random.choice(patients)
-    # 30% chance of critical anomaly (Tachycardia / Hypoxemia)
-    is_anomaly = random.random() < 0.30
-    
-    if is_anomaly:
-        heart_rate = random.randint(108, 145)  # Critical high
-        spo2 = round(random.uniform(86.0, 91.5), 1)  # Hypoxemia
+    roll = random.random()
+
+    # Optional ~5% hardware sensor glitch for Pillar 3/4 streaming contract validation
+    if inject_glitches and roll < 0.05:
+        heart_rate = -15
+        spo2 = 152.0
+        systolic_bp = random.randint(112, 140)
+        diastolic_bp = random.randint(70, 90)
+        body_temp = 37.0
+        alert_status = "SENSOR_GLITCH"
+    # ~25% chance of genuine clinical anomaly (Tachycardia / Hypoxemia)
+    elif roll < 0.30:
+        heart_rate = random.randint(108, 145)
+        spo2 = round(random.uniform(86.0, 91.5), 1)
+        systolic_bp = random.randint(135, 172)
+        diastolic_bp = random.randint(85, 105)
+        body_temp = round(random.uniform(37.8, 39.6), 1)
         alert_status = "CRITICAL_ALERT"
     else:
-        heart_rate = random.randint(62, 95)   # Normal resting
-        spo2 = round(random.uniform(96.0, 99.5), 1)  # Normal oxygen
+        heart_rate = random.randint(62, 95)
+        spo2 = round(random.uniform(96.0, 99.5), 1)
+        systolic_bp = random.randint(110, 132)
+        diastolic_bp = random.randint(70, 84)
+        body_temp = round(random.uniform(36.4, 37.4), 1)
         alert_status = "NORMAL"
 
-    telemetry = {
-        "PatientId": patient["id"],
+    return {
+        "PatientId": str(patient["id"]),
         "PatientName": patient["name"],
         "HospitalWard": patient["ward"],
-        "DeviceTimestamp": datetime.utcnow().isoformat() + "Z",
+        "DeviceTimestamp": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "HeartRate": heart_rate,
         "SpO2": spo2,
-        "SystolicBP": random.randint(112, 148),
-        "DiastolicBP": random.randint(70, 92),
-        "BodyTempC": round(random.uniform(36.5, 38.8), 1),
-        "AlertStatus": alert_status
+        "SystolicBP": systolic_bp,
+        "DiastolicBP": diastolic_bp,
+        "BodyTempC": body_temp,
+        "AlertStatus": alert_status,
     }
-    return telemetry
 
-def main():
-    print(f"Starting Live Patient ICU Telemetry Stream to Fabric Eventstream...")
-    print(f"Target Event Hub: {EVENTHUB_NAME}")
-    producer = EventHubProducerClient.from_connection_string(CONNECTION_STR, eventhub_name=EVENTHUB_NAME)
-    
-    count = 1
-    total_events = 30
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Stream live FHIR-aligned ICU telemetry to Microsoft Fabric Eventstream."
+    )
+    parser.add_argument("--events", type=int, default=30, help="Number of events to emit")
+    parser.add_argument("--interval", type=float, default=1.0, help="Seconds between events")
+    parser.add_argument("--inject-glitches", action="store_true", help="Include ~5% sensor glitches")
+    parser.add_argument("--dry-run", action="store_true", help="Print payloads locally without sending")
+    args = parser.parse_args()
+
+    patients = load_cohort_patients()
+    print(f"Loaded {len(patients)} live FHIR cohort patients from {DEFAULT_COHORT_FILE.name}")
+
+    if args.dry_run:
+        print("DRY RUN MODE — Printing sample payloads (not sending to Event Hub):")
+        for idx in range(1, min(args.events, 5) + 1):
+            payload = generate_patient_telemetry(patients, inject_glitches=args.inject_glitches)
+            print(f"[{idx:02d}] {json.dumps(payload)}")
+        return
+
+    if EventHubProducerClient is None:
+        print("ERROR: azure-eventhub is not installed. Run: pip install azure-eventhub", file=sys.stderr)
+        sys.exit(1)
+
+    conn_str = os.getenv("EVENTHUB_CONNECTION_STR", "").strip()
+    eventhub_name = os.getenv("EVENTHUB_NAME", "").strip() or None
+
+    if not conn_str:
+        print(
+            "ERROR: EVENTHUB_CONNECTION_STR environment variable is not set.\n"
+            "In PowerShell, run:\n"
+            '  $env:EVENTHUB_CONNECTION_STR = "<paste-fabric-eventstream-connection-string>"\n'
+            '  $env:EVENTHUB_NAME = "<eventhub-entity-name-if-not-in-conn-str>"',
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
+    print("Starting Live Patient ICU Telemetry Stream to Fabric Eventstream...")
+    producer = EventHubProducerClient.from_connection_string(
+        conn_str, eventhub_name=eventhub_name
+    )
+
     with producer:
-        while count <= total_events:
-            data = generate_patient_telemetry()
-            event_data_batch = producer.create_batch()
-            event_data_batch.add(EventData(json.dumps(data)))
-            producer.send_batch(event_data_batch)
-            print(f"[{count:02d}/{total_events}] Streamed -> Patient: {data['PatientId']} | HR: {data['HeartRate']} bpm | SpO2: {data['SpO2']}% | Status: {data['AlertStatus']}")
-            time.sleep(1) # 1 event per second
-            count += 1
-            
-    print("\nSUCCESS! 30 Live Patient Vitals Streamed to Fabric Eventstream!")
+        for count in range(1, args.events + 1):
+            data = generate_patient_telemetry(patients, inject_glitches=args.inject_glitches)
+            batch = producer.create_batch()
+            batch.add(EventData(json.dumps(data)))
+            producer.send_batch(batch)
+            print(
+                f"[{count:02d}/{args.events}] Streamed -> Patient: {data['PatientId']} "
+                f"({data['PatientName']}) | HR: {data['HeartRate']} bpm | "
+                f"SpO2: {data['SpO2']}% | Status: {data['AlertStatus']}"
+            )
+            time.sleep(args.interval)
+
+    print(f"\nSUCCESS! {args.events} Live Patient Vitals Streamed to Fabric Eventstream!")
+
 
 if __name__ == "__main__":
     main()

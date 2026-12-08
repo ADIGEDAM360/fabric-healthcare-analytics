@@ -1,0 +1,45 @@
+// ============================================================================
+// SCRIPT  : icu_vitals_kql_queries.kql
+// PURPOSE : Cluster 4 (Source 4) - Fabric Eventhouse Real-Time ICU Analytics
+// DATABASE: EH_ClinicalTelemetry (KQL Database)
+// TABLE   : PatientVitalsStream (Target from Eventstream ES_PatientVitals)
+// ============================================================================
+
+// 1. Live Stream Inspection (Latest 50 Readings)
+PatientVitalsStream
+| order by DeviceTimestamp desc
+| take 50;
+
+// 2. Pillar 3/4 Streaming Quality Gate: Valid Clinical Vitals vs Sensor Glitches
+PatientVitalsStream
+| extend StreamQualityStatus = iff(
+    HeartRate between (25 .. 220) and SpO2 between (50.0 .. 100.0) and SystolicBP between (50 .. 250),
+    "VALID",
+    "SENSOR_GLITCH_DLQ"
+)
+| summarize EventCount = count() by StreamQualityStatus;
+
+// 3. Sub-Second Critical Bedside Alerts (Tachycardia / Hypoxemia / Hypertensive Crisis)
+PatientVitalsStream
+| where HeartRate between (25 .. 220) and SpO2 between (50.0 .. 100.0)
+| where HeartRate > 105 or SpO2 < 92.0 or SystolicBP > 160
+| extend AlertType = case(
+    HeartRate > 105 and SpO2 < 92.0, "CRITICAL_CARDIOPULMONARY",
+    HeartRate > 105,                 "TACHYCARDIA_ALERT",
+    SpO2 < 92.0,                     "HYPOXEMIA_ALERT",
+    "HYPERTENSIVE_SURGE"
+)
+| project DeviceTimestamp, PatientId, PatientName, HospitalWard, HeartRate, SpO2, SystolicBP, BodyTempC, AlertType
+| order by DeviceTimestamp desc;
+
+// 4. 1-Minute Tumbling Window Aggregation (For Fabric Real-Time Dashboard)
+PatientVitalsStream
+| where HeartRate between (25 .. 220) and SpO2 between (50.0 .. 100.0)
+| summarize
+    AvgHeartRate   = round(avg(HeartRate), 1),
+    MinSpO2        = round(min(SpO2), 1),
+    MaxSystolicBP  = max(SystolicBP),
+    CriticalAlerts = countif(AlertStatus == "CRITICAL_ALERT"),
+    ReadingCount   = count()
+  by bin(DeviceTimestamp, 1m), PatientId, PatientName, HospitalWard
+| order by DeviceTimestamp desc;
