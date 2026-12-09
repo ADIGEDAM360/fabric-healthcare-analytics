@@ -46,11 +46,15 @@ DELTA_MAINTENANCE_TARGETS = [
     {"name": "DataLineageAudit",           "zorder": "PipelineRunId"},
 ]
 
-def resolve_delta_target(short_name: str) -> str | None:
-    """Finds the registered Delta table across HackathonLh.dbo.<t> or HackathonLh.<t>."""
+def resolve_delta_target(short_name: str):
+    """Finds the registered Delta table or path-based Tables/<name> Delta folder."""
+    from delta.tables import DeltaTable
     for candidate in (f"HackathonLh.dbo.{short_name}", f"HackathonLh.{short_name}", short_name):
         if spark.catalog.tableExists(candidate):
             return candidate
+    rel_path = f"Tables/{short_name}"
+    if DeltaTable.isDeltaTable(spark, rel_path):
+        return f"delta.`{rel_path}`"
     return None
 
 def get_delta_file_stats(table_name: str):
