@@ -207,6 +207,14 @@ if expected_cols:
         for col_name in missing_cols:
             df_clean = df_clean.withColumn(col_name, lit(None).cast("string"))
         print(f"✅ Successfully auto-backfilled {len(missing_cols)} missing columns as NULL (StringType)!")
+        # Item 6 / Pillar 11: Persist Schema Drift Registry Audit
+        drift_rows = [
+            {"EntityName": str(TARGET_TABLE), "ColumnName": c, "DriftType": "MISSING_OPTIONAL_BACKFILLED", "PipelineRunId": str(PIPELINE_RUN_ID)}
+            for c in missing_cols
+        ]
+        spark.createDataFrame(drift_rows).withColumn("DetectedAtUtc", current_timestamp()) \
+             .write.format("delta").mode("append").option("mergeSchema", "true") \
+             .saveAsTable("HackathonLh.dbo.SchemaChangeRegistry")
     else:
         print(f"✅ [Pillar 6 Drift] All {len(expected_cols)} expected columns are present.")
 else:
