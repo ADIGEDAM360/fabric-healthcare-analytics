@@ -20,6 +20,10 @@ target_table = "HackathonLh.dbo.Bronze_LabDiagnostics"
 dlq_table = "HackathonLh.dbo.Enterprise_DeadLetterQueue"
 config_file_path = "Files/config/ClinicalReferenceRanges.json"
 pipeline_run_id = "MANUAL_RUN"
+replay_mode = "NONE"             # Pillar 9: "NONE", "BACKFILL", or "DLQ_REPLAY"
+backfill_start_date = ""         # Pillar 9: YYYY-MM-DD (optional for BACKFILL)
+backfill_end_date = ""           # Pillar 9: YYYY-MM-DD (optional for BACKFILL)
+target_replay_run_id = ""        # Pillar 9: Optional PipelineRunId for DLQ_REPLAY
 
 # CELL 1: Environment Setup ********************
 
@@ -100,20 +104,48 @@ class DynamicLabDiagnosticRecord(BaseModel):
                     raise err
         return data
 
-# 3. ENTERPRISE LAB PROCESSOR WITH UNIFIED DLQ (Pillars 2, 4)
+# 3. ENTERPRISE LAB PROCESSOR WITH UNIFIED DLQ (Pillars 2, 4, 9)
 class EnterpriseLabProcessor:
-    def __init__(self, spark: SparkSession, raw_path: str, clean_table: str, dlq_table: str, pipeline_run_id: str):
+    def __init__(
+        self,
+        spark: SparkSession,
+        raw_path: str,
+        clean_table: str,
+        dlq_table: str,
+        pipeline_run_id: str,
+        replay_mode: str = "NONE",
+        backfill_start_date: str = "",
+        backfill_end_date: str = "",
+        target_replay_run_id: str = ""
+    ):
         self.spark = spark
         self.raw_path = raw_path
         self.clean_table = clean_table
         self.dlq_table = dlq_table
         self.pipeline_run_id = pipeline_run_id
+        self.replay_mode = replay_mode
+        self.backfill_start_date = backfill_start_date
+        self.backfill_end_date = backfill_end_date
+        self.target_replay_run_id = target_replay_run_id
         self.start_time = time.time()
 
     def process_and_route(self):
-        print(f"📥 Reading raw CSVs from OneLake landing: {self.raw_path}")
-        df_raw = self.spark.read.format("csv").option("header", "true").option("inferSchema", "true").load(self.raw_path)
-        rows = [r.asDict() for r in df_raw.collect()]
+        from pyspark.sql.functions import col
+
+        if self.replay_mode == "DLQ_REPLAY":
+            print(f"🔄 [Pillar 9 DLQ_REPLAY] Reading quarantined LAB_CSV records from {self.dlq_table}")
+            df_dlq_src = self.spark.table(self.dlq_table).filter(col("SourceChannel") == "LAB_CSV")
+            if self.target_replay_run_id:
+                df_dlq_src = df_dlq_src.filter(col("PipelineRunId") == self.target_replay_run_id)
+            rows = [json.loads(r["RawPayload"]) for r in df_dlq_src.select("RawPayload").collect() if r["RawPayload"]]
+        else:
+            print(f"📥 Reading raw CSVs from OneLake landing: {self.raw_path}")
+            df_raw = self.spark.read.format("csv").option("header", "true").option("inferSchema", "true").load(self.raw_path)
+            if self.replay_mode == "BACKFILL" and self.backfill_start_date and self.backfill_end_date and "ResultDate" in df_raw.columns:
+                print(f"🔄 [Pillar 9 BACKFILL] Filtering ResultDate between {self.backfill_start_date} and {self.backfill_end_date}")
+                df_raw = df_raw.filter((col("ResultDate") >= self.backfill_start_date) & (col("ResultDate") <= self.backfill_end_date))
+            rows = [r.asDict() for r in df_raw.collect()]
+
         total_rows_read = len(rows)
 
         valid_records = []
@@ -141,8 +173,23 @@ class EnterpriseLabProcessor:
 
         if valid_records:
             df_clean = self.spark.createDataFrame(valid_records).withColumn("bronze_loaded_at", current_timestamp())
-            df_clean.write.format("delta").mode("append").option("mergeSchema", "true").saveAsTable(self.clean_table)
-            print(f"✅ Successfully wrote {len(valid_records)} validated rows to {self.clean_table}")
+            if self.replay_mode in ("BACKFILL", "DLQ_REPLAY") and self.spark.catalog.tableExists(self.clean_table):
+                from delta.tables import DeltaTable
+                df_clean_dedup = df_clean.dropDuplicates(["PatientID"])
+                print(f"🔄 [Pillar 9 Idempotent MERGE] Upserting {df_clean_dedup.count()} unique PatientID rows into {self.clean_table}")
+                (
+                    DeltaTable.forName(self.spark, self.clean_table).alias("tgt")
+                    .merge(
+                        df_clean_dedup.alias("src"),
+                        "tgt.PatientID = src.PatientID"
+                    )
+                    .whenMatchedUpdateAll()
+                    .whenNotMatchedInsertAll()
+                    .execute()
+                )
+            else:
+                df_clean.write.format("delta").mode("append").option("mergeSchema", "true").saveAsTable(self.clean_table)
+            print(f"✅ Successfully persisted {len(valid_records)} validated rows to {self.clean_table}")
 
         if quarantine_records:
             df_dlq = self.spark.createDataFrame(quarantine_records)
@@ -216,12 +263,19 @@ class EnterpriseLabProcessor:
             except Exception:
                 pass
 
-# 4. EXECUTE ENGINE
+# 4. EXECUTE ENGINE (Pillar 9: Idempotent Backfill / DLQ Replay aware)
+if replay_mode in ("BACKFILL", "DLQ_REPLAY"):
+    print(f"🔄 [Pillar 9] Running in {replay_mode} mode | Window: {backfill_start_date}..{backfill_end_date} | TargetRun: {target_replay_run_id}")
+
 processor = EnterpriseLabProcessor(
     spark=spark,
     raw_path=raw_folder,
     clean_table=target_table,
     dlq_table=dlq_table,
-    pipeline_run_id=pipeline_run_id
+    pipeline_run_id=pipeline_run_id,
+    replay_mode=replay_mode,
+    backfill_start_date=backfill_start_date,
+    backfill_end_date=backfill_end_date,
+    target_replay_run_id=target_replay_run_id
 )
 processor.process_and_route()

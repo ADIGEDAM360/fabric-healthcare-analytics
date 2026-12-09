@@ -23,6 +23,10 @@ target_table      = "HackathonLh.dbo.stg_erp_invoices"
 dlq_table         = "HackathonLh.dbo.Enterprise_DeadLetterQueue"
 config_file_path  = "Files/config/FinancialRules.json"
 pipeline_run_id   = "MANUAL_RUN"
+replay_mode          = "NONE"    # Pillar 9: "NONE", "BACKFILL", or "DLQ_REPLAY"
+backfill_start_date  = ""        # Pillar 9: YYYY-MM-DD (optional for BACKFILL)
+backfill_end_date    = ""        # Pillar 9: YYYY-MM-DD (optional for BACKFILL)
+target_replay_run_id = ""        # Pillar 9: Optional PipelineRunId for DLQ_REPLAY
 
 # METADATA ********************
 
@@ -111,17 +115,30 @@ clean_raw_path = raw_path[6:] if raw_path.startswith("Files/") else raw_path.lst
 resolved_raw_path = f"Files/{clean_raw_path}"
 
 try:
-    df_raw = (
-        spark.read
-             .format("parquet")
-             .option("mergeSchema", "true")
-             .load(resolved_raw_path)
-    )
+    if replay_mode == "DLQ_REPLAY":
+        print(f"🔄 [Pillar 9 DLQ_REPLAY] Reading quarantined ERP_SQL records from: {dlq_table}")
+        df_dlq_src = spark.table(dlq_table).filter(col("SourceChannel") == "ERP_SQL")
+        if target_replay_run_id:
+            df_dlq_src = df_dlq_src.filter(col("PipelineRunId") == target_replay_run_id)
+        payloads = [r["RawPayload"] for r in df_dlq_src.select("RawPayload").collect() if r["RawPayload"]]
+        df_raw = spark.read.json(spark.sparkContext.parallelize(payloads)) if payloads else spark.createDataFrame([], "InvoiceId string")
+    else:
+        df_raw = (
+            spark.read
+                 .format("parquet")
+                 .option("mergeSchema", "true")
+                 .load(resolved_raw_path)
+        )
+        if replay_mode == "BACKFILL" and backfill_start_date and backfill_end_date:
+            date_col = next((c for c in ("LastUpdatedDate", "BillingDate") if c in df_raw.columns), None)
+            if date_col:
+                print(f"🔄 [Pillar 9 BACKFILL] Filtering {date_col} between {backfill_start_date} and {backfill_end_date}")
+                df_raw = df_raw.filter((col(date_col) >= backfill_start_date) & (col(date_col) <= backfill_end_date))
     total_read = df_raw.count()
-    print(f"📥 [Pillar 6] Read {total_read} raw invoice records from: {resolved_raw_path}")
+    print(f"📥 [Pillar 6/9] Read {total_read} raw invoice records")
     print(f"   Schema: {len(df_raw.columns)} columns detected: {df_raw.columns}")
 except Exception as e:
-    print(f"🚨 [Error] Failed to read ERP parquet files from {resolved_raw_path}: {e}")
+    print(f"🚨 [Error] Failed to read ERP records: {e}")
     raise
 
 # Auto-backfill any missing target columns as NULL string
@@ -268,14 +285,26 @@ else:
 if clean_count > 0:
     df_clean_out = df_valid.withColumn("bronze_loaded_at", current_timestamp())
 
-    (
-        df_clean_out.write
-                    .format("delta")
-                    .mode("append")                     # Incremental append
-                    .option("mergeSchema", "true")       # Auto-evolve schema
-                    .saveAsTable(target_table)
-    )
-    print(f"✅ Successfully appended {clean_count} validated invoices to {target_table}")
+    if replay_mode in ("BACKFILL", "DLQ_REPLAY") and spark.catalog.tableExists(target_table):
+        from delta.tables import DeltaTable
+        df_erp_dedup = df_clean_out.dropDuplicates(["InvoiceId"])
+        print(f"🔄 [Pillar 9 Idempotent MERGE] Upserting {df_erp_dedup.count()} unique InvoiceId rows into {target_table}")
+        (
+            DeltaTable.forName(spark, target_table).alias("tgt")
+            .merge(df_erp_dedup.alias("src"), "tgt.InvoiceId = src.InvoiceId")
+            .whenMatchedUpdateAll()
+            .whenNotMatchedInsertAll()
+            .execute()
+        )
+    else:
+        (
+            df_clean_out.write
+                        .format("delta")
+                        .mode("append")                     # Incremental append
+                        .option("mergeSchema", "true")       # Auto-evolve schema
+                        .saveAsTable(target_table)
+        )
+    print(f"✅ Successfully persisted {clean_count} validated invoices to {target_table}")
 else:
     print("⚠️ Warning: 0 valid invoices to write. Staging table was NOT updated this run.")
 

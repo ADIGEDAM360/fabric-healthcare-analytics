@@ -23,6 +23,10 @@ LAKEHOUSE_ID = ""
 JSON_FILE_PATH = "Files/raw/fhir/coverage/08042026122125_Coverage.json"
 TARGET_TABLE = "Coverage"
 PIPELINE_RUN_ID = "MANUAL_RUN"
+REPLAY_MODE = "NONE"             # Pillar 9: "NONE", "BACKFILL", or "DLQ_REPLAY"
+BACKFILL_START_DATE = ""         # Pillar 9: YYYY-MM-DD (optional for BACKFILL)
+BACKFILL_END_DATE = ""           # Pillar 9: YYYY-MM-DD (optional for BACKFILL)
+TARGET_REPLAY_RUN_ID = ""        # Pillar 9: Optional PipelineRunId for DLQ_REPLAY
 
 # METADATA ********************
 
@@ -310,14 +314,26 @@ if corrupt_count > 0:
 
 if clean_count > 0:
     df_valid = df_valid.withColumn("bronze_loaded_at", current_timestamp())
-    (
-        df_valid.write
-               .format("delta")
-               .mode("overwrite")
-               .option("overwriteSchema", "true")
-               .save(ABFSS_TABLE_PATH)
-    )
-    print(f"✅ Successfully wrote {clean_count} validated records to [{TARGET_TABLE}]!")
+    from delta.tables import DeltaTable
+    if REPLAY_MODE in ("BACKFILL", "DLQ_REPLAY") and DeltaTable.isDeltaTable(spark, ABFSS_TABLE_PATH):
+        df_valid_dedup = df_valid.dropDuplicates(["entry_resource_id"])
+        print(f"🔄 [Pillar 9 Idempotent MERGE] Upserting {df_valid_dedup.count()} unique records into [{TARGET_TABLE}]...")
+        (
+            DeltaTable.forPath(spark, ABFSS_TABLE_PATH).alias("tgt")
+            .merge(df_valid_dedup.alias("src"), "tgt.entry_resource_id = src.entry_resource_id")
+            .whenMatchedUpdateAll()
+            .whenNotMatchedInsertAll()
+            .execute()
+        )
+    else:
+        (
+            df_valid.write
+                   .format("delta")
+                   .mode("overwrite")
+                   .option("overwriteSchema", "true")
+                   .save(ABFSS_TABLE_PATH)
+        )
+    print(f"✅ Successfully persisted {clean_count} validated records to [{TARGET_TABLE}]!")
 else:
     print(f"⚠️ Warning: 0 valid records to write for [{TARGET_TABLE}]. Delta table not updated.")
 
