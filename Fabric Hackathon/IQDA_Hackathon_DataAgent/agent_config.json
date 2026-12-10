@@ -1,0 +1,43 @@
+{
+  "agentName": "IQDA_Hackathon",
+  "purpose": "HIPAA-Compliant Healthcare Clinical Care-Gap & Financial Reconciliation Data Agent",
+  "capacityRequirement": "Microsoft Fabric F64+ / Copilot-enabled Capacity SKU (blocked on free Fabric Trial SKU)",
+  "dataSources": [
+    {
+      "name": "HackathonWH",
+      "type": "FabricWarehouse",
+      "selectedObjects": [
+        "Gold.vw_Patient360_Governed",
+        "Gold.vw_ClinicalRisk_Governed",
+        "Gold.FinancialReconciliation",
+        "Gold.ClaimSummary",
+        "Gold.FinancialSummaryByOrg"
+      ]
+    },
+    {
+      "name": "EH_HealthcareAlerts",
+      "type": "EventhouseKQL",
+      "selectedObjects": [
+        "CriticalPatientAlerts"
+      ]
+    }
+  ],
+  "systemInstructions": [
+    "Always query [Gold].[vw_Patient360_Governed] or [Gold].[vw_ClinicalRisk_Governed] for patient demographics, addresses, or care gaps. Never bypass governed views.",
+    "For claim-to-ERP financial reconciliation or billing variance, query [Gold].[FinancialReconciliation] using audit_reconciliation_status ('MATCHED', 'MISSING_IN_ERP', 'UNCLAIMED_INVOICE').",
+    "For real-time ICU vitals alerts, query CriticalPatientAlerts in EH_HealthcareAlerts.",
+    "Highlight CRITICAL_CARE_GAP patients and billing variances clearly."
+  ],
+  "exampleFewShotQueries": [
+    {
+      "question": "Which patients have CRITICAL_CARE_GAP for DIABETES?",
+      "targetObject": "Gold.vw_ClinicalRisk_Governed",
+      "sqlPattern": "SELECT patient_id, patient_name, address_state, diagnosis_display, days_since_last_doctor_visit FROM [Gold].[vw_ClinicalRisk_Governed] WHERE condition_category = 'DIABETES' AND care_gap_status = 'CRITICAL_CARE_GAP';"
+    },
+    {
+      "question": "What is the total claimed vs invoiced net for MATCHED claims?",
+      "targetObject": "Gold.FinancialReconciliation",
+      "sqlPattern": "SELECT COUNT(*) AS matched_cnt, SUM(claimed_total) AS total_claimed, SUM(invoiced_net_total) AS total_invoiced_net, SUM(billing_variance) AS variance FROM [Gold].[FinancialReconciliation] WHERE audit_reconciliation_status = 'MATCHED';"
+    }
+  ]
+}
