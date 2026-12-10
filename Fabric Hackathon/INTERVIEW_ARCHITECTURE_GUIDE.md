@@ -5,9 +5,13 @@
   * Sources 1–3 Batch E2E (`FHIR REST`, `ERP Watermark SQL`, `Lab CSV`) + `DBT_FHIR` Gold (`Patient360`, `FinancialReconciliation`, `ClinicalRiskAndCareGaps`, `ClaimSummary`, `FinancialSummaryByOrg`).
   * Pillar 5 (Lineage Persistence), Pillar 8 (Circuit Breaker), Pillar 9 (Backfill & `DLQ_REPLAY` Delta `MERGE`), Pillar 10 (100% Dynamic Metadata-Driven RBAC Views `vw_Patient360_Governed`, `vw_ClinicalRisk_Governed`), Pillar 11 (Retention Policies, `sp_AssertServingReconciliation`, `NB_FinOps_Maintenance`, `SchemaChangeRegistry`).
   * Cluster 4 Real-Time (`ES_PatientVitals` -> `EH_HealthcareAlerts` -> `RTD_PatientVitalsAlerts` -> `ICU_Critical_HeartRate_Alert`) + Direct Lake (`FHIRModel` with Dynamic RLS + TMDL OLS) + `RPT_HealthcareExecutive` + `IQDA_Hackathon` Data Agent.
-* **`version-b-empi-crosswalk` (Next Branch Reminder):**
+* **`version-b-empi-crosswalk` (Branch 2 — Next):**
   * **Option B:** FHIR `_include` + Enterprise EMPI Crosswalk for multi-source patient matching.
   * **Physical Gold Split (#1 Industry Standard for Direct Lake):** Split `Gold.Patient360_BI` (de-identified: surrogate `patient_id`, age band, `address_state`, metrics — zero PII!) for Direct Lake BI, while keeping `Gold.Patient_Restricted_PHI` isolated for Clinicians/SQL — **eliminating the need for OLS inside Direct Lake**.
+  * **Ontology + Data Agent Binding:** Complete `ONT_HealthcareIQ` time-series binding (`EH_HealthcareAlerts.CriticalPatientAlerts` -> `Patient360`) and wire Data Agent / Operations Agent integration.
+* **`optum-us-claims-modelling` (Branch 3 — US Payer & Claim Modelling):**
+  * Synthea / CMS SynPUF real-world US payer claim adjudication & dimensional modelling.
+  * Full Fabric IQ Ontology + Data Agent + Operations Agent showcase across all 3 branches.
 
 ---
 
