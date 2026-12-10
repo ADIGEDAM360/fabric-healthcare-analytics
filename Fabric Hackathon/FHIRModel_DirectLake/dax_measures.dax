@@ -1,0 +1,30 @@
+// ============================================================================
+// FHIRModel (Direct Lake) — Core Healthcare Clinical & Financial DAX Measures
+// Relationships:
+//   Patient360[patient_id] (1) -> ClaimSummary[patient_id] (*)
+//   Patient360[patient_id] (1) -> FinancialReconciliation[patient_id] (*)
+//   Patient360[patient_id] (1) -> ClinicalRiskAndCareGaps[patient_id] (*)
+// Hidden Security Table (unlinked): Security.UserStateAccess
+// ============================================================================
+
+// Table: FinancialReconciliation
+Total Claimed Amount = SUM(FinancialReconciliation[claimed_total])
+
+Total Invoiced Net = SUM(FinancialReconciliation[invoiced_net_total])
+
+Total Billing Variance = SUM(FinancialReconciliation[billing_variance])
+
+Reconciliation Match Rate % = DIVIDE(
+    CALCULATE(
+        COUNTROWS(FinancialReconciliation),
+        FinancialReconciliation[audit_reconciliation_status] = "MATCHED"
+    ),
+    COUNTROWS(FinancialReconciliation),
+    0
+)
+
+// Table: ClinicalRiskAndCareGaps
+Critical Care Gaps = CALCULATE(
+    DISTINCTCOUNT(ClinicalRiskAndCareGaps[patient_id]),
+    ClinicalRiskAndCareGaps[care_gap_status] = "CRITICAL_CARE_GAP"
+)

@@ -1,0 +1,49 @@
+createOrReplace
+
+	role Role_BI_Dynamic
+		modelPermission: read
+
+		tablePermission Patient360
+			filterExpression =
+					VAR _Allowed =
+					    CALCULATETABLE(
+					        VALUES(UserStateAccess[AllowedState]),
+					        LOWER(UserStateAccess[UserPrincipalName]) = LOWER(USERPRINCIPALNAME())
+					    )
+					RETURN
+					    ("ALL" IN _Allowed) || (Patient360[address_state] IN _Allowed)
+
+			columnPermission full_name
+				metadataPermission: none
+
+			columnPermission name_family
+				metadataPermission: none
+
+			columnPermission name_given
+				metadataPermission: none
+
+			columnPermission birth_date
+				metadataPermission: none
+
+			columnPermission address_line
+				metadataPermission: none
+
+			columnPermission phone_or_email
+				metadataPermission: none
+
+			columnPermission subscriber_member_id
+				metadataPermission: none
+
+		tablePermission ClinicalRiskAndCareGaps
+			columnPermission patient_name
+				metadataPermission: none
+
+			columnPermission phone_or_email
+				metadataPermission: none
+
+		tablePermission ClaimSummary
+			columnPermission patient_name
+				metadataPermission: none
+
+			columnPermission patient_dob
+				metadataPermission: none
