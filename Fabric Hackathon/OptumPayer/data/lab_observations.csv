@@ -1,0 +1,251 @@
+source_lab_id,patient_first_name,patient_last_name,patient_dob,patient_zip,loinc_code,test_name,result_value,units,observation_date
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],23.0,kg/m2,2016-12-28
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,90.2,%,2016-12-28
+LAB-99-40d21d,Sharyl439,Williamson769,1983-10-23,02081,39156-5,Body mass index (BMI) [Ratio],29.7,kg/m2,2018-01-14
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],24.5,kg/m2,2018-01-03
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,91.7,%,2018-01-03
+LAB-99-bc28ad,Krystyna791,Senger904,1994-05-07,01462,39156-5,Body mass index (BMI) [Ratio],22.8,kg/m2,2019-07-13
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],26.2,kg/m2,2019-01-09
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,93.2,%,2019-01-09
+LAB-99-bc28ad,Krystyna791,Senger904,1994-05-07,01462,39156-5,Body mass index (BMI) [Ratio],23.3,kg/m2,2020-06-06
+LAB-99-bc28ad,Krystyna791,Senger904,1994-05-07,01462,39156-5,Body mass index (BMI) [Ratio],24.5,kg/m2,2022-07-16
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],30.5,kg/m2,2020-01-15
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,97.0,%,2020-01-15
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],30.3,kg/m2,2021-01-20
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,96.2,%,2021-01-20
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2017-08-20
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2017-08-20
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,72.3,mg/dL,2017-08-20
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,5792-7,Glucose [Mass/volume] in Urine by Test strip,13.5,mg/dL,2021-10-02
+LAB-99-40d21d,Sharyl439,Williamson769,1983-10-23,02081,39156-5,Body mass index (BMI) [Ratio],28.3,kg/m2,2021-01-17
+LAB-99-bc28ad,Krystyna791,Senger904,1994-05-07,01462,39156-5,Body mass index (BMI) [Ratio],26.5,kg/m2,2025-07-19
+LAB-99-bc28ad,Krystyna791,Senger904,1994-05-07,01462,39156-5,Body mass index (BMI) [Ratio],26.8,kg/m2,2026-09-12
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],27.6,kg/m2,2022-01-26
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,91.9,%,2022-01-26
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.9,%,2018-08-26
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2018-08-26
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,66.9,mg/dL,2018-08-26
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],27.8,kg/m2,2023-02-01
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,91.2,%,2023-02-01
+LAB-99-40d21d,Sharyl439,Williamson769,1983-10-23,02081,39156-5,Body mass index (BMI) [Ratio],30.4,kg/m2,2023-10-29
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.3,%,2019-09-01
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2019-09-01
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,74.1,mg/dL,2019-09-01
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.4,%,2020-09-06
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2020-09-06
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,95.0,mg/dL,2020-09-06
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,39156-5,Body mass index (BMI) [Ratio],28.8,kg/m2,2024-02-07
+LAB-99-5be816,Vanesa40,Willms744,2004-12-08,01059,59576-9,Body mass index (BMI) [Percentile] Per age and sex,92.1,%,2024-02-07
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.6,%,2021-09-12
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2021-09-12
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,78.8,mg/dL,2021-09-12
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2022-09-18
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2022-09-18
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,154.0,mg/dL,2022-09-18
+LAB-99-40d21d,Sharyl439,Williamson769,1983-10-23,02081,39156-5,Body mass index (BMI) [Ratio],27.7,kg/m2,2025-11-02
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2023-09-24
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2023-09-24
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,83.2,mg/dL,2023-09-24
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2024-09-29
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2024-09-29
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,66.9,mg/dL,2024-09-29
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2025-07-13
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2025-07-13
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,92.3,mg/dL,2025-07-13
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2025-07-20
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2025-10-05
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2025-10-05
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,98.9,mg/dL,2025-10-05
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2026-10-11
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,39156-5,Body mass index (BMI) [Ratio],30.6,kg/m2,2026-10-11
+LAB-99-a46f16,Ashton21,Crist667,1964-08-02,01453,2339-0,Glucose [Mass/volume] in Blood,84.2,mg/dL,2026-10-11
+LAB-99-185bac,Glayds212,Hammes673,2024-01-02,02122,39156-5,Body mass index (BMI) [Ratio],17.4,kg/m2,2026-06-09
+LAB-99-185bac,Glayds212,Hammes673,2024-01-02,02122,59576-9,Body mass index (BMI) [Percentile] Per age and sex,82.2,%,2026-06-09
+LAB-99-0d3246,Wilhelmina724,Halvorson124,1994-03-31,02203,39156-5,Body mass index (BMI) [Ratio],21.6,kg/m2,2019-06-06
+LAB-99-0d3246,Wilhelmina724,Halvorson124,1994-03-31,02203,39156-5,Body mass index (BMI) [Ratio],23.5,kg/m2,2022-06-09
+LAB-99-0d3246,Wilhelmina724,Halvorson124,1994-03-31,02203,39156-5,Body mass index (BMI) [Ratio],24.9,kg/m2,2025-06-12
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],16.6,kg/m2,2017-07-16
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,35.0,%,2017-07-16
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],17.1,kg/m2,2018-07-22
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,33.4,%,2018-07-22
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],17.1,kg/m2,2018-08-05
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,33.2,%,2018-08-05
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],17.1,kg/m2,2018-08-19
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,33.2,%,2018-08-19
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],17.0,kg/m2,2019-07-28
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,23.9,%,2019-07-28
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],17.0,kg/m2,2020-08-02
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,15.6,%,2020-08-02
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],18.2,kg/m2,2021-08-08
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,24.8,%,2021-08-08
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],20.6,kg/m2,2022-08-14
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,51.6,%,2022-08-14
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],21.3,kg/m2,2022-11-13
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,58.6,%,2022-11-13
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,5792-7,Glucose [Mass/volume] in Urine by Test strip,12.9,mg/dL,2022-11-26
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],21.6,kg/m2,2023-08-20
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,57.8,%,2023-08-20
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],21.4,kg/m2,2024-08-25
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,51.1,%,2024-08-25
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],22.9,kg/m2,2025-08-31
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,64.3,%,2025-08-31
+LAB-99-85a09b,Cecilia788,Zamudio115,2006-07-02,00000,39156-5,Body mass index (BMI) [Ratio],24.3,kg/m2,2026-09-06
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],26.5,kg/m2,2017-08-26
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,93.8,%,2017-08-26
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],27.5,kg/m2,2018-09-01
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,94.1,%,2018-09-01
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],28.5,kg/m2,2019-09-07
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,94.5,%,2019-09-07
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],29.5,kg/m2,2020-09-12
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,94.8,%,2020-09-12
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],32.7,kg/m2,2021-09-18
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,96.8,%,2021-09-18
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],30.2,kg/m2,2022-09-24
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,94.0,%,2022-09-24
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],30.0,kg/m2,2025-01-11
+LAB-99-ea724e,Georgia502,Leffler128,2003-07-26,01085,39156-5,Body mass index (BMI) [Ratio],30.5,kg/m2,2025-09-27
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],16.9,kg/m2,2017-06-04
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,65.2,%,2017-06-04
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],17.4,kg/m2,2018-06-10
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,62.8,%,2018-06-10
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],18.0,kg/m2,2019-06-16
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,63.1,%,2019-06-16
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],18.1,kg/m2,2020-06-21
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,54.7,%,2020-06-21
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],18.3,kg/m2,2021-06-27
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,47.7,%,2021-06-27
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],19.2,kg/m2,2022-07-03
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,49.1,%,2022-07-03
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],20.2,kg/m2,2023-07-09
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,53.8,%,2023-07-09
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],20.6,kg/m2,2024-07-14
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,49.8,%,2024-07-14
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],20.2,kg/m2,2025-07-20
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,34.1,%,2025-07-20
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,39156-5,Body mass index (BMI) [Ratio],20.5,kg/m2,2026-07-26
+LAB-99-3b0a82,Winston220,Sawayn19,2008-06-01,01085,59576-9,Body mass index (BMI) [Percentile] Per age and sex,28.4,%,2026-07-26
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,2017-09-04
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],25.5,kg/m2,2017-09-04
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,70.5,mg/dL,2017-09-04
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.9,%,2018-09-10
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],26.1,kg/m2,2018-09-10
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,68.7,mg/dL,2018-09-10
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.2,%,2019-09-16
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],26.4,kg/m2,2019-09-16
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,64.1,mg/dL,2019-09-16
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.2,%,2020-01-13
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],26.4,kg/m2,2020-01-13
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,80.5,mg/dL,2020-01-13
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.9,%,2020-09-21
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],27.1,kg/m2,2020-09-21
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,76.8,mg/dL,2020-09-21
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.3,%,2021-09-27
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],27.5,kg/m2,2021-09-27
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,86.9,mg/dL,2021-09-27
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,2022-10-03
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],28.0,kg/m2,2022-10-03
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,99.9,mg/dL,2022-10-03
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.3,%,2023-10-09
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],28.4,kg/m2,2023-10-09
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,99.6,mg/dL,2023-10-09
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,2024-10-14
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],28.8,kg/m2,2024-10-14
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,89.9,mg/dL,2024-10-14
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,2025-10-20
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],29.4,kg/m2,2025-10-20
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,93.4,mg/dL,2025-10-20
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,2026-10-26
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,39156-5,Body mass index (BMI) [Ratio],29.8,kg/m2,2026-10-26
+LAB-99-808eba,Guadalupe206,Torp761,1987-06-15,01810,2339-0,Glucose [Mass/volume] in Blood,93.2,mg/dL,2026-10-26
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],15.8,kg/m2,2017-09-13
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,9.0,%,2017-09-13
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],16.0,kg/m2,2018-09-19
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,6.1,%,2018-09-19
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],16.1,kg/m2,2019-09-25
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,3.6,%,2019-09-25
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],16.5,kg/m2,2020-09-30
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,3.4,%,2020-09-30
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],17.1,kg/m2,2021-10-06
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,4.3,%,2021-10-06
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],17.9,kg/m2,2022-10-12
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,7.2,%,2022-10-12
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],18.0,kg/m2,2023-10-18
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,6.7,%,2023-10-18
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],18.8,kg/m2,2024-10-23
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],19.5,kg/m2,2025-10-29
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,5792-7,Glucose [Mass/volume] in Urine by Test strip,2.9,mg/dL,2026-02-15
+LAB-99-487524,Yanira774,Nienow652,2004-08-18,00000,39156-5,Body mass index (BMI) [Ratio],20.2,kg/m2,2026-11-04
+LAB-99-4444ba,Abby752,Muller251,1999-04-26,02131,39156-5,Body mass index (BMI) [Ratio],26.6,kg/m2,2017-06-19
+LAB-99-4444ba,Abby752,Muller251,1999-04-26,02131,59576-9,Body mass index (BMI) [Percentile] Per age and sex,88.0,%,2017-06-19
+LAB-99-4444ba,Abby752,Muller251,1999-04-26,02131,39156-5,Body mass index (BMI) [Ratio],25.5,kg/m2,2018-06-25
+LAB-99-4444ba,Abby752,Muller251,1999-04-26,02131,59576-9,Body mass index (BMI) [Percentile] Per age and sex,82.1,%,2018-06-25
+LAB-99-4444ba,Abby752,Muller251,1999-04-26,02131,39156-5,Body mass index (BMI) [Ratio],24.8,kg/m2,2021-06-28
+LAB-99-4444ba,Abby752,Muller251,1999-04-26,02131,39156-5,Body mass index (BMI) [Ratio],26.6,kg/m2,2024-07-01
+LAB-99-4444ba,Abby752,Muller251,1999-04-26,02131,5792-7,Glucose [Mass/volume] in Urine by Test strip,6.3,mg/dL,2025-11-26
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,39156-5,Body mass index (BMI) [Ratio],16.4,kg/m2,2023-03-31
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,53.3,%,2023-03-31
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,39156-5,Body mass index (BMI) [Ratio],16.0,kg/m2,2023-09-29
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,47.5,%,2023-09-29
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,39156-5,Body mass index (BMI) [Ratio],15.9,kg/m2,2024-03-29
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,51.2,%,2024-03-29
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,39156-5,Body mass index (BMI) [Ratio],15.7,kg/m2,2024-09-27
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,52.0,%,2024-09-27
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,39156-5,Body mass index (BMI) [Ratio],14.8,kg/m2,2025-10-03
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,26.6,%,2025-10-03
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,39156-5,Body mass index (BMI) [Ratio],14.2,kg/m2,2026-10-09
+LAB-99-723fc8,Richard937,Torp761,2020-10-23,00000,59576-9,Body mass index (BMI) [Percentile] Per age and sex,13.7,%,2026-10-09
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],30.2,kg/m2,2017-04-18
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],27.6,kg/m2,2018-05-01
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.0,%,2019-02-05
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],28.1,kg/m2,2019-02-05
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,88.0,mg/dL,2019-02-05
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.1,%,2019-04-23
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],28.3,kg/m2,2019-04-23
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,101.2,mg/dL,2019-04-23
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.1,%,2019-04-30
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.1,%,2019-05-07
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],28.3,kg/m2,2019-05-07
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,108.4,mg/dL,2019-05-07
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.1,%,2019-06-04
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],28.3,kg/m2,2019-06-04
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,124.2,mg/dL,2019-06-04
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.1,%,2019-06-25
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],28.4,kg/m2,2019-06-25
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,113.8,mg/dL,2019-06-25
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.3,%,2020-05-12
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],29.0,kg/m2,2020-05-12
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,106.3,mg/dL,2020-05-12
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.4,%,2021-05-18
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],29.7,kg/m2,2021-05-18
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,119.9,mg/dL,2021-05-18
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.5,%,2022-05-24
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],30.0,kg/m2,2022-05-24
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,119.5,mg/dL,2022-05-24
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.5,%,2023-05-30
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],27.9,kg/m2,2023-05-30
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,167.9,mg/dL,2023-05-30
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.6,%,2024-06-04
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],28.5,kg/m2,2024-06-04
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,161.8,mg/dL,2024-06-04
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.8,%,2025-06-10
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],29.2,kg/m2,2025-06-10
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,139.2,mg/dL,2025-06-10
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,2026-06-16
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,39156-5,Body mass index (BMI) [Ratio],29.8,kg/m2,2026-06-16
+LAB-99-2a56f4,Lani848,Schaefer657,1962-01-30,01464,2339-0,Glucose [Mass/volume] in Blood,69.1,mg/dL,2026-06-16
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.2,%,2017-10-16
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,39156-5,Body mass index (BMI) [Ratio],23.5,kg/m2,2017-10-16
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,2339-0,Glucose [Mass/volume] in Blood,93.8,mg/dL,2017-10-16
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.3,%,2017-10-23
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.3,%,2017-10-30
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,39156-5,Body mass index (BMI) [Ratio],23.5,kg/m2,2017-10-30
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,2339-0,Glucose [Mass/volume] in Blood,70.4,mg/dL,2017-10-30
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,2018-10-22
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,39156-5,Body mass index (BMI) [Ratio],23.5,kg/m2,2018-10-22
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,2339-0,Glucose [Mass/volume] in Blood,84.1,mg/dL,2018-10-22
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,2019-10-28
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,39156-5,Body mass index (BMI) [Ratio],23.5,kg/m2,2019-10-28
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,2339-0,Glucose [Mass/volume] in Blood,87.0,mg/dL,2019-10-28
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.8,%,2020-11-02
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,39156-5,Body mass index (BMI) [Ratio],23.5,kg/m2,2020-11-02
+LAB-99-b0458b,Thu65,Ondricka197,1955-08-08,01105,2339-0,Glucose [Mass/volume] in Blood,65.7,mg/dL,2020-11-02
