@@ -1,0 +1,1000 @@
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20161228120000||ORU^R01|MSG-00001|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00001|LAB-00001|39156-5^Body mass index (BMI) [Ratio]^LN|||20161228
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20161228120000||ORU^R01|MSG-00002|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00002|LAB-00002|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20161228
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||90.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180114120000||ORU^R01|MSG-00003|P|2.5.1
+PID|1||LAB-99-40d21d||Williamson769^Sharyl439||19831023|F|||^^^Massachusetts^02081
+OBR|1|ORD-00003|LAB-00003|39156-5^Body mass index (BMI) [Ratio]^LN|||20180114
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.7|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180103120000||ORU^R01|MSG-00004|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00004|LAB-00004|39156-5^Body mass index (BMI) [Ratio]^LN|||20180103
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||24.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180103120000||ORU^R01|MSG-00005|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00005|LAB-00005|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180103
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||91.7|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190713120000||ORU^R01|MSG-00006|P|2.5.1
+PID|1||LAB-99-bc28ad||Senger904^Krystyna791||19940507|F|||^^^Massachusetts^01462
+OBR|1|ORD-00006|LAB-00006|39156-5^Body mass index (BMI) [Ratio]^LN|||20190713
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||22.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190109120000||ORU^R01|MSG-00007|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00007|LAB-00007|39156-5^Body mass index (BMI) [Ratio]^LN|||20190109
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190109120000||ORU^R01|MSG-00008|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00008|LAB-00008|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20190109
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||93.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200606120000||ORU^R01|MSG-00009|P|2.5.1
+PID|1||LAB-99-bc28ad||Senger904^Krystyna791||19940507|F|||^^^Massachusetts^01462
+OBR|1|ORD-00009|LAB-00009|39156-5^Body mass index (BMI) [Ratio]^LN|||20200606
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220716120000||ORU^R01|MSG-00010|P|2.5.1
+PID|1||LAB-99-bc28ad||Senger904^Krystyna791||19940507|F|||^^^Massachusetts^01462
+OBR|1|ORD-00010|LAB-00010|39156-5^Body mass index (BMI) [Ratio]^LN|||20220716
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||24.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200115120000||ORU^R01|MSG-00011|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00011|LAB-00011|39156-5^Body mass index (BMI) [Ratio]^LN|||20200115
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200115120000||ORU^R01|MSG-00012|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00012|LAB-00012|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20200115
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||97.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210120120000||ORU^R01|MSG-00013|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00013|LAB-00013|39156-5^Body mass index (BMI) [Ratio]^LN|||20210120
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210120120000||ORU^R01|MSG-00014|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00014|LAB-00014|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20210120
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||96.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170820120000||ORU^R01|MSG-00015|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00015|LAB-00015|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20170820
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170820120000||ORU^R01|MSG-00016|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00016|LAB-00016|39156-5^Body mass index (BMI) [Ratio]^LN|||20170820
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170820120000||ORU^R01|MSG-00017|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00017|LAB-00017|2339-0^Glucose [Mass/volume] in Blood^LN|||20170820
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||72.3|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20211002120000||ORU^R01|MSG-00018|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00018|LAB-00018|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN|||20211002
+OBX|1|NM|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN||13.5|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210117120000||ORU^R01|MSG-00019|P|2.5.1
+PID|1||LAB-99-40d21d||Williamson769^Sharyl439||19831023|F|||^^^Massachusetts^02081
+OBR|1|ORD-00019|LAB-00019|39156-5^Body mass index (BMI) [Ratio]^LN|||20210117
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250719120000||ORU^R01|MSG-00020|P|2.5.1
+PID|1||LAB-99-bc28ad||Senger904^Krystyna791||19940507|F|||^^^Massachusetts^01462
+OBR|1|ORD-00020|LAB-00020|39156-5^Body mass index (BMI) [Ratio]^LN|||20250719
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260912120000||ORU^R01|MSG-00021|P|2.5.1
+PID|1||LAB-99-bc28ad||Senger904^Krystyna791||19940507|F|||^^^Massachusetts^01462
+OBR|1|ORD-00021|LAB-00021|39156-5^Body mass index (BMI) [Ratio]^LN|||20260912
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220126120000||ORU^R01|MSG-00022|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00022|LAB-00022|39156-5^Body mass index (BMI) [Ratio]^LN|||20220126
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220126120000||ORU^R01|MSG-00023|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00023|LAB-00023|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20220126
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||91.9|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180826120000||ORU^R01|MSG-00024|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00024|LAB-00024|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20180826
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||5.9|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180826120000||ORU^R01|MSG-00025|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00025|LAB-00025|39156-5^Body mass index (BMI) [Ratio]^LN|||20180826
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180826120000||ORU^R01|MSG-00026|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00026|LAB-00026|2339-0^Glucose [Mass/volume] in Blood^LN|||20180826
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||66.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230201120000||ORU^R01|MSG-00027|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00027|LAB-00027|39156-5^Body mass index (BMI) [Ratio]^LN|||20230201
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230201120000||ORU^R01|MSG-00028|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00028|LAB-00028|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20230201
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||91.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20231029120000||ORU^R01|MSG-00029|P|2.5.1
+PID|1||LAB-99-40d21d||Williamson769^Sharyl439||19831023|F|||^^^Massachusetts^02081
+OBR|1|ORD-00029|LAB-00029|39156-5^Body mass index (BMI) [Ratio]^LN|||20231029
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190901120000||ORU^R01|MSG-00030|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00030|LAB-00030|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190901
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190901120000||ORU^R01|MSG-00031|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00031|LAB-00031|39156-5^Body mass index (BMI) [Ratio]^LN|||20190901
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190901120000||ORU^R01|MSG-00032|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00032|LAB-00032|2339-0^Glucose [Mass/volume] in Blood^LN|||20190901
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||74.1|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200906120000||ORU^R01|MSG-00033|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00033|LAB-00033|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20200906
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.4|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200906120000||ORU^R01|MSG-00034|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00034|LAB-00034|39156-5^Body mass index (BMI) [Ratio]^LN|||20200906
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200906120000||ORU^R01|MSG-00035|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00035|LAB-00035|2339-0^Glucose [Mass/volume] in Blood^LN|||20200906
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||95.0|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240207120000||ORU^R01|MSG-00036|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00036|LAB-00036|39156-5^Body mass index (BMI) [Ratio]^LN|||20240207
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240207120000||ORU^R01|MSG-00037|P|2.5.1
+PID|1||LAB-99-5be816||Willms744^Vanesa40||20041208|F|||^^^Massachusetts^01059
+OBR|1|ORD-00037|LAB-00037|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20240207
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||92.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210912120000||ORU^R01|MSG-00038|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00038|LAB-00038|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20210912
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.6|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210912120000||ORU^R01|MSG-00039|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00039|LAB-00039|39156-5^Body mass index (BMI) [Ratio]^LN|||20210912
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210912120000||ORU^R01|MSG-00040|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00040|LAB-00040|2339-0^Glucose [Mass/volume] in Blood^LN|||20210912
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||78.8|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220918120000||ORU^R01|MSG-00041|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00041|LAB-00041|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20220918
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220918120000||ORU^R01|MSG-00042|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00042|LAB-00042|39156-5^Body mass index (BMI) [Ratio]^LN|||20220918
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220918120000||ORU^R01|MSG-00043|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00043|LAB-00043|2339-0^Glucose [Mass/volume] in Blood^LN|||20220918
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||154.0|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251102120000||ORU^R01|MSG-00044|P|2.5.1
+PID|1||LAB-99-40d21d||Williamson769^Sharyl439||19831023|F|||^^^Massachusetts^02081
+OBR|1|ORD-00044|LAB-00044|39156-5^Body mass index (BMI) [Ratio]^LN|||20251102
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.7|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230924120000||ORU^R01|MSG-00045|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00045|LAB-00045|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20230924
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230924120000||ORU^R01|MSG-00046|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00046|LAB-00046|39156-5^Body mass index (BMI) [Ratio]^LN|||20230924
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230924120000||ORU^R01|MSG-00047|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00047|LAB-00047|2339-0^Glucose [Mass/volume] in Blood^LN|||20230924
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||83.2|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240929120000||ORU^R01|MSG-00048|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00048|LAB-00048|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20240929
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240929120000||ORU^R01|MSG-00049|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00049|LAB-00049|39156-5^Body mass index (BMI) [Ratio]^LN|||20240929
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240929120000||ORU^R01|MSG-00050|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00050|LAB-00050|2339-0^Glucose [Mass/volume] in Blood^LN|||20240929
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||66.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250713120000||ORU^R01|MSG-00051|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00051|LAB-00051|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20250713
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250713120000||ORU^R01|MSG-00052|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00052|LAB-00052|39156-5^Body mass index (BMI) [Ratio]^LN|||20250713
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250713120000||ORU^R01|MSG-00053|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00053|LAB-00053|2339-0^Glucose [Mass/volume] in Blood^LN|||20250713
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||92.3|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250720120000||ORU^R01|MSG-00054|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00054|LAB-00054|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20250720
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251005120000||ORU^R01|MSG-00055|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00055|LAB-00055|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20251005
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251005120000||ORU^R01|MSG-00056|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00056|LAB-00056|39156-5^Body mass index (BMI) [Ratio]^LN|||20251005
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251005120000||ORU^R01|MSG-00057|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00057|LAB-00057|2339-0^Glucose [Mass/volume] in Blood^LN|||20251005
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||98.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261011120000||ORU^R01|MSG-00058|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00058|LAB-00058|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20261011
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261011120000||ORU^R01|MSG-00059|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00059|LAB-00059|39156-5^Body mass index (BMI) [Ratio]^LN|||20261011
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261011120000||ORU^R01|MSG-00060|P|2.5.1
+PID|1||LAB-99-a46f16||Crist667^Ashton21||19640802|F|||^^^Massachusetts^01453
+OBR|1|ORD-00060|LAB-00060|2339-0^Glucose [Mass/volume] in Blood^LN|||20261011
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||84.2|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260609120000||ORU^R01|MSG-00061|P|2.5.1
+PID|1||LAB-99-185bac||Hammes673^Glayds212||20240102|F|||^^^Massachusetts^02122
+OBR|1|ORD-00061|LAB-00061|39156-5^Body mass index (BMI) [Ratio]^LN|||20260609
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260609120000||ORU^R01|MSG-00062|P|2.5.1
+PID|1||LAB-99-185bac||Hammes673^Glayds212||20240102|F|||^^^Massachusetts^02122
+OBR|1|ORD-00062|LAB-00062|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20260609
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||82.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190606120000||ORU^R01|MSG-00063|P|2.5.1
+PID|1||LAB-99-0d3246||Halvorson124^Wilhelmina724||19940331|F|||^^^Massachusetts^02203
+OBR|1|ORD-00063|LAB-00063|39156-5^Body mass index (BMI) [Ratio]^LN|||20190606
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||21.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220609120000||ORU^R01|MSG-00064|P|2.5.1
+PID|1||LAB-99-0d3246||Halvorson124^Wilhelmina724||19940331|F|||^^^Massachusetts^02203
+OBR|1|ORD-00064|LAB-00064|39156-5^Body mass index (BMI) [Ratio]^LN|||20220609
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250612120000||ORU^R01|MSG-00065|P|2.5.1
+PID|1||LAB-99-0d3246||Halvorson124^Wilhelmina724||19940331|F|||^^^Massachusetts^02203
+OBR|1|ORD-00065|LAB-00065|39156-5^Body mass index (BMI) [Ratio]^LN|||20250612
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||24.9|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170716120000||ORU^R01|MSG-00066|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00066|LAB-00066|39156-5^Body mass index (BMI) [Ratio]^LN|||20170716
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||16.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170716120000||ORU^R01|MSG-00067|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00067|LAB-00067|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20170716
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||35.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180722120000||ORU^R01|MSG-00068|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00068|LAB-00068|39156-5^Body mass index (BMI) [Ratio]^LN|||20180722
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180722120000||ORU^R01|MSG-00069|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00069|LAB-00069|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180722
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||33.4|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180805120000||ORU^R01|MSG-00070|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00070|LAB-00070|39156-5^Body mass index (BMI) [Ratio]^LN|||20180805
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180805120000||ORU^R01|MSG-00071|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00071|LAB-00071|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180805
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||33.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180819120000||ORU^R01|MSG-00072|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00072|LAB-00072|39156-5^Body mass index (BMI) [Ratio]^LN|||20180819
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180819120000||ORU^R01|MSG-00073|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00073|LAB-00073|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180819
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||33.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190728120000||ORU^R01|MSG-00074|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00074|LAB-00074|39156-5^Body mass index (BMI) [Ratio]^LN|||20190728
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190728120000||ORU^R01|MSG-00075|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00075|LAB-00075|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20190728
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||23.9|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200802120000||ORU^R01|MSG-00076|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00076|LAB-00076|39156-5^Body mass index (BMI) [Ratio]^LN|||20200802
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200802120000||ORU^R01|MSG-00077|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00077|LAB-00077|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20200802
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||15.6|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210808120000||ORU^R01|MSG-00078|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00078|LAB-00078|39156-5^Body mass index (BMI) [Ratio]^LN|||20210808
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||18.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210808120000||ORU^R01|MSG-00079|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00079|LAB-00079|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20210808
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||24.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220814120000||ORU^R01|MSG-00080|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00080|LAB-00080|39156-5^Body mass index (BMI) [Ratio]^LN|||20220814
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||20.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220814120000||ORU^R01|MSG-00081|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00081|LAB-00081|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20220814
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||51.6|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221113120000||ORU^R01|MSG-00082|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00082|LAB-00082|39156-5^Body mass index (BMI) [Ratio]^LN|||20221113
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||21.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221113120000||ORU^R01|MSG-00083|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00083|LAB-00083|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20221113
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||58.6|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221126120000||ORU^R01|MSG-00084|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00084|LAB-00084|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN|||20221126
+OBX|1|NM|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN||12.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230820120000||ORU^R01|MSG-00085|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00085|LAB-00085|39156-5^Body mass index (BMI) [Ratio]^LN|||20230820
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||21.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230820120000||ORU^R01|MSG-00086|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00086|LAB-00086|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20230820
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||57.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240825120000||ORU^R01|MSG-00087|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00087|LAB-00087|39156-5^Body mass index (BMI) [Ratio]^LN|||20240825
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||21.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240825120000||ORU^R01|MSG-00088|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00088|LAB-00088|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20240825
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||51.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250831120000||ORU^R01|MSG-00089|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00089|LAB-00089|39156-5^Body mass index (BMI) [Ratio]^LN|||20250831
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||22.9|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250831120000||ORU^R01|MSG-00090|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00090|LAB-00090|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20250831
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||64.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260906120000||ORU^R01|MSG-00091|P|2.5.1
+PID|1||LAB-99-85a09b||Zamudio115^Cecilia788||20060702|F|||^^^Massachusetts^00000
+OBR|1|ORD-00091|LAB-00091|39156-5^Body mass index (BMI) [Ratio]^LN|||20260906
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||24.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170826120000||ORU^R01|MSG-00092|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00092|LAB-00092|39156-5^Body mass index (BMI) [Ratio]^LN|||20170826
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170826120000||ORU^R01|MSG-00093|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00093|LAB-00093|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20170826
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||93.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180901120000||ORU^R01|MSG-00094|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00094|LAB-00094|39156-5^Body mass index (BMI) [Ratio]^LN|||20180901
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180901120000||ORU^R01|MSG-00095|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00095|LAB-00095|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180901
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||94.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190907120000||ORU^R01|MSG-00096|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00096|LAB-00096|39156-5^Body mass index (BMI) [Ratio]^LN|||20190907
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190907120000||ORU^R01|MSG-00097|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00097|LAB-00097|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20190907
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||94.5|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200912120000||ORU^R01|MSG-00098|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00098|LAB-00098|39156-5^Body mass index (BMI) [Ratio]^LN|||20200912
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200912120000||ORU^R01|MSG-00099|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00099|LAB-00099|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20200912
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||94.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210918120000||ORU^R01|MSG-00100|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00100|LAB-00100|39156-5^Body mass index (BMI) [Ratio]^LN|||20210918
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||32.7|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210918120000||ORU^R01|MSG-00101|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00101|LAB-00101|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20210918
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||96.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220924120000||ORU^R01|MSG-00102|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00102|LAB-00102|39156-5^Body mass index (BMI) [Ratio]^LN|||20220924
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220924120000||ORU^R01|MSG-00103|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00103|LAB-00103|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20220924
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||94.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250111120000||ORU^R01|MSG-00104|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00104|LAB-00104|39156-5^Body mass index (BMI) [Ratio]^LN|||20250111
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250927120000||ORU^R01|MSG-00105|P|2.5.1
+PID|1||LAB-99-ea724e||Leffler128^Georgia502||20030726|F|||^^^Massachusetts^01085
+OBR|1|ORD-00105|LAB-00105|39156-5^Body mass index (BMI) [Ratio]^LN|||20250927
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170604120000||ORU^R01|MSG-00106|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00106|LAB-00106|39156-5^Body mass index (BMI) [Ratio]^LN|||20170604
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||16.9|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170604120000||ORU^R01|MSG-00107|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00107|LAB-00107|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20170604
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||65.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180610120000||ORU^R01|MSG-00108|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00108|LAB-00108|39156-5^Body mass index (BMI) [Ratio]^LN|||20180610
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180610120000||ORU^R01|MSG-00109|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00109|LAB-00109|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180610
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||62.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190616120000||ORU^R01|MSG-00110|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00110|LAB-00110|39156-5^Body mass index (BMI) [Ratio]^LN|||20190616
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||18.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190616120000||ORU^R01|MSG-00111|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00111|LAB-00111|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20190616
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||63.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200621120000||ORU^R01|MSG-00112|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00112|LAB-00112|39156-5^Body mass index (BMI) [Ratio]^LN|||20200621
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||18.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200621120000||ORU^R01|MSG-00113|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00113|LAB-00113|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20200621
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||54.7|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210627120000||ORU^R01|MSG-00114|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00114|LAB-00114|39156-5^Body mass index (BMI) [Ratio]^LN|||20210627
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||18.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210627120000||ORU^R01|MSG-00115|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00115|LAB-00115|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20210627
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||47.7|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220703120000||ORU^R01|MSG-00116|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00116|LAB-00116|39156-5^Body mass index (BMI) [Ratio]^LN|||20220703
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||19.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220703120000||ORU^R01|MSG-00117|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00117|LAB-00117|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20220703
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||49.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230709120000||ORU^R01|MSG-00118|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00118|LAB-00118|39156-5^Body mass index (BMI) [Ratio]^LN|||20230709
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||20.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230709120000||ORU^R01|MSG-00119|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00119|LAB-00119|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20230709
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||53.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240714120000||ORU^R01|MSG-00120|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00120|LAB-00120|39156-5^Body mass index (BMI) [Ratio]^LN|||20240714
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||20.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240714120000||ORU^R01|MSG-00121|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00121|LAB-00121|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20240714
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||49.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250720120000||ORU^R01|MSG-00122|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00122|LAB-00122|39156-5^Body mass index (BMI) [Ratio]^LN|||20250720
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||20.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250720120000||ORU^R01|MSG-00123|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00123|LAB-00123|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20250720
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||34.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260726120000||ORU^R01|MSG-00124|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00124|LAB-00124|39156-5^Body mass index (BMI) [Ratio]^LN|||20260726
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||20.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260726120000||ORU^R01|MSG-00125|P|2.5.1
+PID|1||LAB-99-3b0a82||Sawayn19^Winston220||20080601|M|||^^^Massachusetts^01085
+OBR|1|ORD-00125|LAB-00125|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20260726
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||28.4|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170904120000||ORU^R01|MSG-00126|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00126|LAB-00126|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20170904
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170904120000||ORU^R01|MSG-00127|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00127|LAB-00127|39156-5^Body mass index (BMI) [Ratio]^LN|||20170904
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||25.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170904120000||ORU^R01|MSG-00128|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00128|LAB-00128|2339-0^Glucose [Mass/volume] in Blood^LN|||20170904
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||70.5|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180910120000||ORU^R01|MSG-00129|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00129|LAB-00129|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20180910
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||5.9|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180910120000||ORU^R01|MSG-00130|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00130|LAB-00130|39156-5^Body mass index (BMI) [Ratio]^LN|||20180910
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180910120000||ORU^R01|MSG-00131|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00131|LAB-00131|2339-0^Glucose [Mass/volume] in Blood^LN|||20180910
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||68.7|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190916120000||ORU^R01|MSG-00132|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00132|LAB-00132|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190916
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190916120000||ORU^R01|MSG-00133|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00133|LAB-00133|39156-5^Body mass index (BMI) [Ratio]^LN|||20190916
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190916120000||ORU^R01|MSG-00134|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00134|LAB-00134|2339-0^Glucose [Mass/volume] in Blood^LN|||20190916
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||64.1|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200113120000||ORU^R01|MSG-00135|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00135|LAB-00135|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20200113
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200113120000||ORU^R01|MSG-00136|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00136|LAB-00136|39156-5^Body mass index (BMI) [Ratio]^LN|||20200113
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200113120000||ORU^R01|MSG-00137|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00137|LAB-00137|2339-0^Glucose [Mass/volume] in Blood^LN|||20200113
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||80.5|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200921120000||ORU^R01|MSG-00138|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00138|LAB-00138|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20200921
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||5.9|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200921120000||ORU^R01|MSG-00139|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00139|LAB-00139|39156-5^Body mass index (BMI) [Ratio]^LN|||20200921
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200921120000||ORU^R01|MSG-00140|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00140|LAB-00140|2339-0^Glucose [Mass/volume] in Blood^LN|||20200921
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||76.8|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210927120000||ORU^R01|MSG-00141|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00141|LAB-00141|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20210927
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210927120000||ORU^R01|MSG-00142|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00142|LAB-00142|39156-5^Body mass index (BMI) [Ratio]^LN|||20210927
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210927120000||ORU^R01|MSG-00143|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00143|LAB-00143|2339-0^Glucose [Mass/volume] in Blood^LN|||20210927
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||86.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221003120000||ORU^R01|MSG-00144|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00144|LAB-00144|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20221003
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221003120000||ORU^R01|MSG-00145|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00145|LAB-00145|39156-5^Body mass index (BMI) [Ratio]^LN|||20221003
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221003120000||ORU^R01|MSG-00146|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00146|LAB-00146|2339-0^Glucose [Mass/volume] in Blood^LN|||20221003
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||99.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20231009120000||ORU^R01|MSG-00147|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00147|LAB-00147|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20231009
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20231009120000||ORU^R01|MSG-00148|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00148|LAB-00148|39156-5^Body mass index (BMI) [Ratio]^LN|||20231009
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20231009120000||ORU^R01|MSG-00149|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00149|LAB-00149|2339-0^Glucose [Mass/volume] in Blood^LN|||20231009
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||99.6|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20241014120000||ORU^R01|MSG-00150|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00150|LAB-00150|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20241014
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20241014120000||ORU^R01|MSG-00151|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00151|LAB-00151|39156-5^Body mass index (BMI) [Ratio]^LN|||20241014
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20241014120000||ORU^R01|MSG-00152|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00152|LAB-00152|2339-0^Glucose [Mass/volume] in Blood^LN|||20241014
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||89.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251020120000||ORU^R01|MSG-00153|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00153|LAB-00153|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20251020
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251020120000||ORU^R01|MSG-00154|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00154|LAB-00154|39156-5^Body mass index (BMI) [Ratio]^LN|||20251020
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251020120000||ORU^R01|MSG-00155|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00155|LAB-00155|2339-0^Glucose [Mass/volume] in Blood^LN|||20251020
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||93.4|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261026120000||ORU^R01|MSG-00156|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00156|LAB-00156|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20261026
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261026120000||ORU^R01|MSG-00157|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00157|LAB-00157|39156-5^Body mass index (BMI) [Ratio]^LN|||20261026
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261026120000||ORU^R01|MSG-00158|P|2.5.1
+PID|1||LAB-99-808eba||Torp761^Guadalupe206||19870615|M|||^^^Massachusetts^01810
+OBR|1|ORD-00158|LAB-00158|2339-0^Glucose [Mass/volume] in Blood^LN|||20261026
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||93.2|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170913120000||ORU^R01|MSG-00159|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00159|LAB-00159|39156-5^Body mass index (BMI) [Ratio]^LN|||20170913
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||15.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170913120000||ORU^R01|MSG-00160|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00160|LAB-00160|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20170913
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||9.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180919120000||ORU^R01|MSG-00161|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00161|LAB-00161|39156-5^Body mass index (BMI) [Ratio]^LN|||20180919
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||16.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180919120000||ORU^R01|MSG-00162|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00162|LAB-00162|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180919
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||6.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190925120000||ORU^R01|MSG-00163|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00163|LAB-00163|39156-5^Body mass index (BMI) [Ratio]^LN|||20190925
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||16.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190925120000||ORU^R01|MSG-00164|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00164|LAB-00164|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20190925
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||3.6|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200930120000||ORU^R01|MSG-00165|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00165|LAB-00165|39156-5^Body mass index (BMI) [Ratio]^LN|||20200930
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||16.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200930120000||ORU^R01|MSG-00166|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00166|LAB-00166|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20200930
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||3.4|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20211006120000||ORU^R01|MSG-00167|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00167|LAB-00167|39156-5^Body mass index (BMI) [Ratio]^LN|||20211006
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20211006120000||ORU^R01|MSG-00168|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00168|LAB-00168|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20211006
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||4.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221012120000||ORU^R01|MSG-00169|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00169|LAB-00169|39156-5^Body mass index (BMI) [Ratio]^LN|||20221012
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||17.9|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20221012120000||ORU^R01|MSG-00170|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00170|LAB-00170|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20221012
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||7.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20231018120000||ORU^R01|MSG-00171|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00171|LAB-00171|39156-5^Body mass index (BMI) [Ratio]^LN|||20231018
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||18.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20231018120000||ORU^R01|MSG-00172|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00172|LAB-00172|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20231018
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||6.7|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20241023120000||ORU^R01|MSG-00173|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00173|LAB-00173|39156-5^Body mass index (BMI) [Ratio]^LN|||20241023
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||18.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251029120000||ORU^R01|MSG-00174|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00174|LAB-00174|39156-5^Body mass index (BMI) [Ratio]^LN|||20251029
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||19.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260215120000||ORU^R01|MSG-00175|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00175|LAB-00175|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN|||20260215
+OBX|1|NM|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN||2.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261104120000||ORU^R01|MSG-00176|P|2.5.1
+PID|1||LAB-99-487524||Nienow652^Yanira774||20040818|F|||^^^Massachusetts^00000
+OBR|1|ORD-00176|LAB-00176|39156-5^Body mass index (BMI) [Ratio]^LN|||20261104
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||20.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170619120000||ORU^R01|MSG-00177|P|2.5.1
+PID|1||LAB-99-4444ba||Muller251^Abby752||19990426|F|||^^^Massachusetts^02131
+OBR|1|ORD-00177|LAB-00177|39156-5^Body mass index (BMI) [Ratio]^LN|||20170619
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170619120000||ORU^R01|MSG-00178|P|2.5.1
+PID|1||LAB-99-4444ba||Muller251^Abby752||19990426|F|||^^^Massachusetts^02131
+OBR|1|ORD-00178|LAB-00178|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20170619
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||88.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180625120000||ORU^R01|MSG-00179|P|2.5.1
+PID|1||LAB-99-4444ba||Muller251^Abby752||19990426|F|||^^^Massachusetts^02131
+OBR|1|ORD-00179|LAB-00179|39156-5^Body mass index (BMI) [Ratio]^LN|||20180625
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||25.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180625120000||ORU^R01|MSG-00180|P|2.5.1
+PID|1||LAB-99-4444ba||Muller251^Abby752||19990426|F|||^^^Massachusetts^02131
+OBR|1|ORD-00180|LAB-00180|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20180625
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||82.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210628120000||ORU^R01|MSG-00181|P|2.5.1
+PID|1||LAB-99-4444ba||Muller251^Abby752||19990426|F|||^^^Massachusetts^02131
+OBR|1|ORD-00181|LAB-00181|39156-5^Body mass index (BMI) [Ratio]^LN|||20210628
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||24.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240701120000||ORU^R01|MSG-00182|P|2.5.1
+PID|1||LAB-99-4444ba||Muller251^Abby752||19990426|F|||^^^Massachusetts^02131
+OBR|1|ORD-00182|LAB-00182|39156-5^Body mass index (BMI) [Ratio]^LN|||20240701
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||26.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251126120000||ORU^R01|MSG-00183|P|2.5.1
+PID|1||LAB-99-4444ba||Muller251^Abby752||19990426|F|||^^^Massachusetts^02131
+OBR|1|ORD-00183|LAB-00183|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN|||20251126
+OBX|1|NM|5792-7^Glucose [Mass/volume] in Urine by Test strip^LN||6.3|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230331120000||ORU^R01|MSG-00184|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00184|LAB-00184|39156-5^Body mass index (BMI) [Ratio]^LN|||20230331
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||16.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230331120000||ORU^R01|MSG-00185|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00185|LAB-00185|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20230331
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||53.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230929120000||ORU^R01|MSG-00186|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00186|LAB-00186|39156-5^Body mass index (BMI) [Ratio]^LN|||20230929
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||16.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230929120000||ORU^R01|MSG-00187|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00187|LAB-00187|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20230929
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||47.5|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240329120000||ORU^R01|MSG-00188|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00188|LAB-00188|39156-5^Body mass index (BMI) [Ratio]^LN|||20240329
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||15.9|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240329120000||ORU^R01|MSG-00189|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00189|LAB-00189|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20240329
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||51.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240927120000||ORU^R01|MSG-00190|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00190|LAB-00190|39156-5^Body mass index (BMI) [Ratio]^LN|||20240927
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||15.7|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240927120000||ORU^R01|MSG-00191|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00191|LAB-00191|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20240927
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||52.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251003120000||ORU^R01|MSG-00192|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00192|LAB-00192|39156-5^Body mass index (BMI) [Ratio]^LN|||20251003
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||14.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20251003120000||ORU^R01|MSG-00193|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00193|LAB-00193|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20251003
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||26.6|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261009120000||ORU^R01|MSG-00194|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00194|LAB-00194|39156-5^Body mass index (BMI) [Ratio]^LN|||20261009
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||14.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20261009120000||ORU^R01|MSG-00195|P|2.5.1
+PID|1||LAB-99-723fc8||Torp761^Richard937||20201023|M|||^^^Massachusetts^00000
+OBR|1|ORD-00195|LAB-00195|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN|||20261009
+OBX|1|NM|59576-9^Body mass index (BMI) [Percentile] Per age and sex^LN||13.7|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20170418120000||ORU^R01|MSG-00196|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00196|LAB-00196|39156-5^Body mass index (BMI) [Ratio]^LN|||20170418
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20180501120000||ORU^R01|MSG-00197|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00197|LAB-00197|39156-5^Body mass index (BMI) [Ratio]^LN|||20180501
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.6|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190205120000||ORU^R01|MSG-00198|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00198|LAB-00198|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190205
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190205120000||ORU^R01|MSG-00199|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00199|LAB-00199|39156-5^Body mass index (BMI) [Ratio]^LN|||20190205
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.1|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190205120000||ORU^R01|MSG-00200|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00200|LAB-00200|2339-0^Glucose [Mass/volume] in Blood^LN|||20190205
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||88.0|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190423120000||ORU^R01|MSG-00201|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00201|LAB-00201|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190423
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190423120000||ORU^R01|MSG-00202|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00202|LAB-00202|39156-5^Body mass index (BMI) [Ratio]^LN|||20190423
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190423120000||ORU^R01|MSG-00203|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00203|LAB-00203|2339-0^Glucose [Mass/volume] in Blood^LN|||20190423
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||101.2|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190430120000||ORU^R01|MSG-00204|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00204|LAB-00204|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190430
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190507120000||ORU^R01|MSG-00205|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00205|LAB-00205|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190507
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190507120000||ORU^R01|MSG-00206|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00206|LAB-00206|39156-5^Body mass index (BMI) [Ratio]^LN|||20190507
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190507120000||ORU^R01|MSG-00207|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00207|LAB-00207|2339-0^Glucose [Mass/volume] in Blood^LN|||20190507
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||108.4|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190604120000||ORU^R01|MSG-00208|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00208|LAB-00208|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190604
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190604120000||ORU^R01|MSG-00209|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00209|LAB-00209|39156-5^Body mass index (BMI) [Ratio]^LN|||20190604
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.3|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190604120000||ORU^R01|MSG-00210|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00210|LAB-00210|2339-0^Glucose [Mass/volume] in Blood^LN|||20190604
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||124.2|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190625120000||ORU^R01|MSG-00211|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00211|LAB-00211|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20190625
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.1|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190625120000||ORU^R01|MSG-00212|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00212|LAB-00212|39156-5^Body mass index (BMI) [Ratio]^LN|||20190625
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.4|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20190625120000||ORU^R01|MSG-00213|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00213|LAB-00213|2339-0^Glucose [Mass/volume] in Blood^LN|||20190625
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||113.8|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200512120000||ORU^R01|MSG-00214|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00214|LAB-00214|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20200512
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200512120000||ORU^R01|MSG-00215|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00215|LAB-00215|39156-5^Body mass index (BMI) [Ratio]^LN|||20200512
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20200512120000||ORU^R01|MSG-00216|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00216|LAB-00216|2339-0^Glucose [Mass/volume] in Blood^LN|||20200512
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||106.3|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210518120000||ORU^R01|MSG-00217|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00217|LAB-00217|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20210518
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.4|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210518120000||ORU^R01|MSG-00218|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00218|LAB-00218|39156-5^Body mass index (BMI) [Ratio]^LN|||20210518
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.7|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20210518120000||ORU^R01|MSG-00219|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00219|LAB-00219|2339-0^Glucose [Mass/volume] in Blood^LN|||20210518
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||119.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220524120000||ORU^R01|MSG-00220|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00220|LAB-00220|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20220524
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.5|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220524120000||ORU^R01|MSG-00221|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00221|LAB-00221|39156-5^Body mass index (BMI) [Ratio]^LN|||20220524
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||30.0|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20220524120000||ORU^R01|MSG-00222|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00222|LAB-00222|2339-0^Glucose [Mass/volume] in Blood^LN|||20220524
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||119.5|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230530120000||ORU^R01|MSG-00223|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00223|LAB-00223|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20230530
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||5.5|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230530120000||ORU^R01|MSG-00224|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00224|LAB-00224|39156-5^Body mass index (BMI) [Ratio]^LN|||20230530
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||27.9|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20230530120000||ORU^R01|MSG-00225|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00225|LAB-00225|2339-0^Glucose [Mass/volume] in Blood^LN|||20230530
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||167.9|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240604120000||ORU^R01|MSG-00226|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00226|LAB-00226|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20240604
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||5.6|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240604120000||ORU^R01|MSG-00227|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00227|LAB-00227|39156-5^Body mass index (BMI) [Ratio]^LN|||20240604
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||28.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20240604120000||ORU^R01|MSG-00228|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00228|LAB-00228|2339-0^Glucose [Mass/volume] in Blood^LN|||20240604
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||161.8|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250610120000||ORU^R01|MSG-00229|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00229|LAB-00229|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20250610
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||5.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250610120000||ORU^R01|MSG-00230|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00230|LAB-00230|39156-5^Body mass index (BMI) [Ratio]^LN|||20250610
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.2|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20250610120000||ORU^R01|MSG-00231|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00231|LAB-00231|2339-0^Glucose [Mass/volume] in Blood^LN|||20250610
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||139.2|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260616120000||ORU^R01|MSG-00232|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00232|LAB-00232|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20260616
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260616120000||ORU^R01|MSG-00233|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00233|LAB-00233|39156-5^Body mass index (BMI) [Ratio]^LN|||20260616
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||29.8|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20260616120000||ORU^R01|MSG-00234|P|2.5.1
+PID|1||LAB-99-2a56f4||Schaefer657^Lani848||19620130|F|||^^^Massachusetts^01464
+OBR|1|ORD-00234|LAB-00234|2339-0^Glucose [Mass/volume] in Blood^LN|||20260616
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||69.1|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20171016120000||ORU^R01|MSG-00235|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00235|LAB-00235|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20171016
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.2|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20171016120000||ORU^R01|MSG-00236|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00236|LAB-00236|39156-5^Body mass index (BMI) [Ratio]^LN|||20171016
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20171016120000||ORU^R01|MSG-00237|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00237|LAB-00237|2339-0^Glucose [Mass/volume] in Blood^LN|||20171016
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||93.8|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20171023120000||ORU^R01|MSG-00238|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00238|LAB-00238|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20171023
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20171030120000||ORU^R01|MSG-00239|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00239|LAB-00239|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20171030
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.3|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20171030120000||ORU^R01|MSG-00240|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00240|LAB-00240|39156-5^Body mass index (BMI) [Ratio]^LN|||20171030
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20171030120000||ORU^R01|MSG-00241|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00241|LAB-00241|2339-0^Glucose [Mass/volume] in Blood^LN|||20171030
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||70.4|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20181022120000||ORU^R01|MSG-00242|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00242|LAB-00242|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20181022
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20181022120000||ORU^R01|MSG-00243|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00243|LAB-00243|39156-5^Body mass index (BMI) [Ratio]^LN|||20181022
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20181022120000||ORU^R01|MSG-00244|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00244|LAB-00244|2339-0^Glucose [Mass/volume] in Blood^LN|||20181022
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||84.1|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20191028120000||ORU^R01|MSG-00245|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00245|LAB-00245|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20191028
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||6.0|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20191028120000||ORU^R01|MSG-00246|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00246|LAB-00246|39156-5^Body mass index (BMI) [Ratio]^LN|||20191028
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20191028120000||ORU^R01|MSG-00247|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00247|LAB-00247|2339-0^Glucose [Mass/volume] in Blood^LN|||20191028
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||87.0|mg/dL|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20201102120000||ORU^R01|MSG-00248|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00248|LAB-00248|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20201102
+OBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||5.8|%|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20201102120000||ORU^R01|MSG-00249|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00249|LAB-00249|39156-5^Body mass index (BMI) [Ratio]^LN|||20201102
+OBX|1|NM|39156-5^Body mass index (BMI) [Ratio]^LN||23.5|kg/m2|||||F
+MSH|^~\&|QUEST_LAB|MA_FACILITY|USACOLH|EDW|20201102120000||ORU^R01|MSG-00250|P|2.5.1
+PID|1||LAB-99-b0458b||Ondricka197^Thu65||19550808|F|||^^^Massachusetts^01105
+OBR|1|ORD-00250|LAB-00250|2339-0^Glucose [Mass/volume] in Blood^LN|||20201102
+OBX|1|NM|2339-0^Glucose [Mass/volume] in Blood^LN||65.7|mg/dL|||||F

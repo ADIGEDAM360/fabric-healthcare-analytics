@@ -1,0 +1,28 @@
+{
+  "apis": [
+    {
+      "contract_name": "CMS_NPPES_NPI_Registry_Live",
+      "base_url": "https://npiregistry.cms.hhs.gov",
+      "relative_url": "/api/?version=2.1&state=MA&limit=100",
+      "auth_type": "Anonymous",
+      "target_lakehouse_path": "Files/landing/api/nppes_providers/nppes_ma.json",
+      "purpose": "Live US Government Provider NPI Reference API pulled directly by Fabric Copy/Web Activity"
+    },
+    {
+      "contract_name": "HAPI_FHIR_R4_ExplanationOfBenefit_Live",
+      "base_url": "https://hapi.fhir.org",
+      "relative_url": "/baseR4/ExplanationOfBenefit?_count=50&_format=json",
+      "auth_type": "Anonymous",
+      "target_lakehouse_path": "Files/landing/api/fhir_eob/fhir_eob_bundle.json",
+      "purpose": "Live CARIN Blue Button (C4BB) Payer-Provider Interoperability API JSON Bundle"
+    },
+    {
+      "contract_name": "HAPI_FHIR_R4_Observation_Live",
+      "base_url": "https://hapi.fhir.org",
+      "relative_url": "/baseR4/Observation?category=laboratory&_count=50&_format=json",
+      "auth_type": "Anonymous",
+      "target_lakehouse_path": "Files/landing/api/fhir_labs/fhir_obs_bundle.json",
+      "purpose": "Live FHIR R4 Laboratory Observation JSON Bundle"
+    }
+  ]
+}

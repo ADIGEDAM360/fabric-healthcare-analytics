@@ -1,0 +1,246 @@
+{
+  "X12_837_Claims": {
+    "source_format": "x12_edi",
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "claim_id",
+      "claim_version",
+      "claim_status",
+      "denial_reason_code",
+      "claim_type",
+      "drg_code",
+      "secondary_payer_id",
+      "prior_payer_paid",
+      "source_patient_id",
+      "patient_first_name",
+      "patient_last_name",
+      "patient_dob",
+      "patient_gender",
+      "ssn_last4",
+      "patient_city",
+      "patient_state",
+      "patient_zip",
+      "provider_npi",
+      "provider_name",
+      "prior_auth_id",
+      "service_date",
+      "received_date",
+      "total_billed",
+      "total_allowed",
+      "total_paid",
+      "deductible_amt",
+      "copay_amt",
+      "coinsurance_amt",
+      "member_responsibility"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_837_001",
+        "category": "STRUCTURAL",
+        "field": "claim_id",
+        "type": "not_null",
+        "reason": "Missing mandatory X12 CLM01 claim identifier"
+      },
+      {
+        "rule_id": "DQ_837_002",
+        "category": "FINANCIAL",
+        "field": "total_billed",
+        "type": "header_line_parity",
+        "tolerance": 0.05,
+        "reason": "Header total_billed does not equal SUM(SV1 line_billed)"
+      },
+      {
+        "rule_id": "DQ_837_003",
+        "category": "PROVIDER_NPI",
+        "field": "provider_npi",
+        "type": "regex",
+        "pattern": "^[12][0-9]{9}$",
+        "reason": "Invalid Billing Provider NPI (must be 10 digits starting with 1 or 2)"
+      },
+      {
+        "rule_id": "DQ_837_004",
+        "category": "FINANCIAL",
+        "field": "total_allowed",
+        "type": "min_value",
+        "min": 0.0,
+        "reason": "Negative allowed/paid amount rejected in Bronze DQ gate"
+      },
+      {
+        "rule_id": "DQ_837_005",
+        "category": "CLINICAL_COHERENCE",
+        "field": "procedure_code",
+        "type": "gender_cpt_guard",
+        "blocked_pairs": [{"gender": "M", "cpt": "59400"}],
+        "reason": "Clinical mismatch: Obstetrics CPT billed for Male patient"
+      },
+      {
+        "rule_id": "DQ_837_006",
+        "category": "TIMELY_FILING",
+        "field": "received_date",
+        "type": "max_lag_days",
+        "max_days": 180,
+        "reason": "CO-29 Timely Filing Limit exceeded (>180 days from service_date)"
+      },
+      {
+        "rule_id": "DQ_837_007",
+        "category": "COB_NON_DUPLICATION",
+        "field": "prior_payer_paid",
+        "type": "cob_cap",
+        "reason": "COB Overpayment: prior_payer_paid + total_paid exceeds total_allowed"
+      }
+    ]
+  },
+  "OLTP_834_Enrollment": {
+    "source_format": "sql_watermark",
+    "schema_drift_policy": "STRICT",
+    "target_columns": [
+      "enrollment_row_id",
+      "source_member_id",
+      "member_uid_ref",
+      "ssn_last4",
+      "mbi",
+      "first_name",
+      "last_name",
+      "dob",
+      "gender",
+      "address",
+      "city",
+      "state",
+      "zip_code",
+      "payer_id",
+      "payer_name",
+      "plan_tier",
+      "monthly_premium",
+      "annual_oopm_limit",
+      "effective_start_date",
+      "effective_end_date",
+      "termination_type",
+      "modified_at"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_834_001",
+        "category": "STRUCTURAL",
+        "field": "source_member_id",
+        "type": "not_null",
+        "reason": "Missing 834 subscriber identifier"
+      },
+      {
+        "rule_id": "DQ_834_002",
+        "category": "TEMPORAL",
+        "field": "effective_start_date",
+        "type": "date_order",
+        "end_field": "effective_end_date",
+        "reason": "Invalid SCD2 window: effective_start_date > effective_end_date"
+      }
+    ]
+  },
+  "OLTP_278_PriorAuth": {
+    "source_format": "sql_watermark",
+    "schema_drift_policy": "STRICT",
+    "target_columns": [
+      "auth_id",
+      "source_member_id",
+      "provider_npi",
+      "procedure_code",
+      "approved_units",
+      "request_date",
+      "valid_from",
+      "valid_to",
+      "auth_status",
+      "modified_at"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_278_001",
+        "category": "CLINICAL_AUTH",
+        "field": "approved_units",
+        "type": "min_value",
+        "min": 1,
+        "reason": "Prior Authorization must authorize at least 1 service unit"
+      }
+    ]
+  },
+  "OLTP_835_Adjustments": {
+    "source_format": "sql_watermark",
+    "schema_drift_policy": "STRICT",
+    "target_columns": [
+      "adj_row_id",
+      "claim_id",
+      "claim_version",
+      "claim_status",
+      "new_allowed_amt",
+      "new_paid_amt",
+      "adjustment_reason",
+      "modified_at"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_835_001",
+        "category": "FINANCIAL",
+        "field": "claim_version",
+        "type": "min_value",
+        "min": 1,
+        "reason": "Stale claim_version < 1 intercepted before Silver MERGE"
+      }
+    ]
+  },
+  "NCPDP_Pharmacy": {
+    "source_format": "jsonl",
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "rx_claim_id",
+      "claim_version",
+      "rx_status",
+      "fill_date",
+      "source_rx_patient_id",
+      "first_name",
+      "last_name",
+      "dob",
+      "zip_code",
+      "ndc_code",
+      "drug_name",
+      "days_supply",
+      "billed_amt",
+      "paid_amt"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_RX_001",
+        "category": "PHARMACY_NDC",
+        "field": "ndc_code",
+        "type": "regex",
+        "pattern": "^[0-9]{5}-[0-9]{4}-[0-9]{2}$",
+        "reason": "Invalid 11-digit 5-4-2 National Drug Code (NDC)"
+      }
+    ]
+  },
+  "HL7_Labs": {
+    "source_format": "hl7_v2",
+    "schema_drift_policy": "ALLOW_EVOLUTION",
+    "target_columns": [
+      "message_id",
+      "source_lab_id",
+      "patient_last_name",
+      "patient_first_name",
+      "patient_dob",
+      "patient_gender",
+      "patient_state",
+      "patient_zip",
+      "loinc_code",
+      "test_name",
+      "result_value",
+      "units",
+      "observation_date"
+    ],
+    "dq_rules": [
+      {
+        "rule_id": "DQ_LAB_001",
+        "category": "CLINICAL_SENSOR",
+        "field": "loinc_code",
+        "type": "not_null",
+        "reason": "Missing LOINC diagnostic observation code in HL7 OBX segment"
+      }
+    ]
+  }
+}
