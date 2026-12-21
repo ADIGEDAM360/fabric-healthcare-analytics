@@ -23,17 +23,19 @@ Whenever responding to the user, strictly follow these core principles:
   2. **Approval Gate**: Explicitly ask for user review and approval on the ideation.
   3. **Implementation Only Upon Approval**: Proceed to code generation, notebook authoring, or SQL deployment ONLY AFTER the user confirms/approves the ideation.
 
-### 2. Interactive "Code From Scratch & User Types It" Mode
-- When building PySpark, SQL, JSON contracts, or dbt models for mastery:
-  - Break implementation into small, clean **10–25 line logical blocks** (never dump huge 200-line blocks all at once unless the user explicitly asks for full copy-paste).
-  - Explain **why** each line exists from scratch, give the user a clear scaffold or block to **type themselves** in their editor/Fabric notebook, review their typed code, catch mistakes together, and confirm understanding before moving to the next block.
+### 2. Interactive "Code From Scratch & User Types It" Mode (Strict Block-by-Block)
+- When building Control Plane SQL, Data Contracts (`JSON`), PySpark notebooks, or `dbt`/Warehouse models:
+  - **NEVER pre-write whole `>25`-line engineering files to disk or ask the user to blind copy-paste multi-hundred-line scripts** (only raw synthetic source seeders like `2,518`-row `INSERT` scripts may be generated directly).
+  - Break every engineering file into **small `10–25` line logical blocks** (one concept at a time).
+  - For files already in the repo (`setup_aco_control_plane.sql`, `ACOClaimsContracts.json`, etc.), **do NOT make the user bulk-run them** — instead, walk through **every block from scratch (`10–25` lines per turn)** so the user **types it themselves** inside Fabric Query Editor / VS Code / Notebook, understands every single line/data type/keyword (*bariki*), runs/verifies it live, and only then moves to the next block!
+  - Review the user's typed code, explain subtle production bugs/edge cases, and run **Break-It / 2-Question Checkpoints** along the way.
 
-### 3. Mandatory 4-Part Code Deep Dive
-Every time ANY code is written, modified, or reviewed, provide:
-1. **Line-by-Line Code Explanation**: Break down every single line, function, parameter, and keyword.
-2. **Line-by-Line Concrete Example**: Provide realistic before-and-after values showing exact step-by-step transformations.
-3. **Production Use Case**: Explain the real-world healthcare (FHIR/EDI/clinical/financial) and enterprise data engineering context.
-4. **Edge Cases & Failure Modes**: Detail potential anomalies, rare data conditions, and how the code guards against them.
+### 3. Mandatory 4-Part Code & Query Deep Dive (No Shortcuts!)
+Every time ANY SQL query (even small `Lookup` queries, `INSERT`/`UPDATE` snippets), Fabric Pipeline dynamic expression (`@...`), JSON contract, `dbt` model, or PySpark code is shown, modified, or reviewed, **ALWAYS** provide before moving on:
+1. **Line-by-Line Code & Query Explanation**: Break down every single clause (`JOIN`, `CASE WHEN`, `STRING_AGG`, `@if`, `@coalesce`), function, parameter, and keyword in simple language.
+2. **Line-by-Line Concrete Before/After Example**: Show actual sample input rows/values going in and the exact transformed output row/string coming out.
+3. **Production Use Case (Story Tie-In)**: Explain the real-world US Healthcare (`RIS`/`PACS`/`ACO`/`EDI`/`FHIR`) reason this exact pattern is used instead of a simpler hack.
+4. **Edge Cases & Failure Modes**: Detail subtle bugs, `NULL` traps, or Fabric quirks this snippet avoids.
 
 ### 4. Always Use Full Forms, Simple Pacing & 2-Layer Production Story
 - **Full Form (`ABBR`) Rule**: Never use unexplained acronyms — always write the Full Form first (`Slowly Changing Dimension Type 2 (SCD2)`, `Enterprise Master Patient Index (EMPI)`, `Medical Loss Ratio (MLR)`, etc.).

@@ -218,10 +218,13 @@ CREATE OR ALTER PROCEDURE [Config].[UpdateSourceWatermark]
 AS
 BEGIN
     SET NOCOUNT ON;
-    UPDATE [Config].[SourceRegistry]
-    SET [WatermarkValue] = @NewWatermarkValue,
-        [ModifiedDate]   = GETUTCDATE()
-    WHERE [SourceName] = @SourceName;
+    IF @NewWatermarkValue IS NOT NULL AND LTRIM(RTRIM(@NewWatermarkValue)) <> ''
+    BEGIN
+        UPDATE [Config].[SourceRegistry]
+        SET [WatermarkValue] = @NewWatermarkValue,
+            [ModifiedDate]   = GETUTCDATE()
+        WHERE [SourceName] = @SourceName;
+    END;
 END;
 GO
 
@@ -251,9 +254,10 @@ CREATE OR ALTER PROCEDURE [Log].[sp_Pipeline_End]
 AS
 BEGIN
     SET NOCOUNT ON;
+    DECLARE @NowUtc DATETIME2(7) = GETUTCDATE();
     UPDATE [Log].[Execution_Pipeline]
-    SET [EndTimeUtc]       = GETUTCDATE(),
-        [DurationSeconds]  = DATEDIFF(SECOND, [StartTimeUtc], GETUTCDATE()),
+    SET [EndTimeUtc]       = @NowUtc,
+        [DurationSeconds]  = DATEDIFF(SECOND, [StartTimeUtc], @NowUtc),
         [Status]           = @Status,
         [ErrorMessage]     = @ErrorMessage,
         [EstimatedCostUsd] = @EstimatedCostUsd
@@ -523,6 +527,12 @@ VALUES
 (@ObsApiId, 'category', 'laboratory', 1, 1),
 (@ObsApiId, '_count', '50', 1, 2),
 (@ObsApiId, '_format', 'json', 1, 3);
+GO
+
+INSERT INTO [Config].[ApiPagination] ([ApiConfigId], [PaginationType], [PaginationValue])
+SELECT [ApiConfigId], 'MaxRequestNumber', '1' FROM [Config].[ApiConfig]
+UNION ALL
+SELECT [ApiConfigId], 'AbsoluteUrl', '$.link[?(@.relation == ''next'')].url' FROM [Config].[ApiConfig];
 GO
 
 -- 5B. Unified Multi-Protocol SourceRegistry (drives PL_ACO_Master_Enterprise & Child Pipelines)

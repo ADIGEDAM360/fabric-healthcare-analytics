@@ -19,7 +19,7 @@ CREATE TABLE [OLTP].[MemberEnrollment_834] (
     gender                CHAR(1) NULL,
     address               NVARCHAR(200) NULL,
     city                  NVARCHAR(100) NULL,
-    state                 NVARCHAR(10) NULL,
+    state                 NVARCHAR(50) NULL,
     zip_code              NVARCHAR(10) NULL,
     payer_id              NVARCHAR(80) NOT NULL,
     payer_name            NVARCHAR(150) NOT NULL,
